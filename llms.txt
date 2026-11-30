@@ -9,8 +9,8 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 123
-- Followers: 254
+- Original public repositories: 127
+- Followers: 253
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
 
@@ -93,6 +93,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [pegrep](https://github.com/copyleftdev/pegrep) [Rust]: Text and structural search with readable PEG patterns, typed captures, and JSON output.
 - [pi-mini-rack](https://github.com/copyleftdev/pi-mini-rack): Cost-optimized 10-inch Raspberry Pi cluster rack builds (–). Four verified BOMs with PoE+ switch, DeskPi RackMate, and UPS. MILP-optimized pricing.
 - [r30rg](https://github.com/copyleftdev/r30rg) [Rust]: Chaos & adversarial testing framework for Arbitrum rollup stacks — deterministic simulation + live Docker fault injection. Same seed = same chaos = reproducible bugs.
+- [ringwright](https://github.com/copyleftdev/ringwright) [Rust]: Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export CAD models you can keep working on.
 - [shard-router](https://github.com/copyleftdev/shard-router) [Makefile]: Deterministic-first shard router for the Kalshi exchange: verified shard resolution, exact integer fee schedules, async-safe prefunding, ledger reconciliation, VOPR-style DST. Rust, TigerStyle.
 - [simulated-annealing-article](https://github.com/copyleftdev/simulated-annealing-article) [Rust]: Stop Guessing: simulated annealing article with a reproducible Rust experiment, equal-budget baselines, raw results, and independent verification.
 - [superforecasting-skills-pack](https://github.com/copyleftdev/superforecasting-skills-pack) [Python]: Thirteen research-attributed forecasting skills for Claude — Brier scoring, calibration decomposition, logit pooling, Bayesian updating, reference classes, conditional trees. Every technique names its research and states its limits.
@@ -115,6 +116,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [sk1llz](https://github.com/copyleftdev/sk1llz) [Python]: The skills of the gods, encoded for mortals. Legendary engineer coding philosophies as Anthropic-compatible Skills.
 - [symgliph](https://github.com/copyleftdev/symgliph) [Rust]: SCGP reference implementation in Rust: compile large codebases into verified semantic graphs, deterministic glyphs, and token-budgeted AI context.
 - [murmur](https://github.com/copyleftdev/murmur) [Rust]: Voice typing that never leaves your machine. Local NVIDIA Parakeet transcription, Rust + iced, for Linux.
+- [pulsefold](https://github.com/copyleftdev/pulsefold) [Rust]: A playable replay debugger: can an AI agent's instruction canary stay exact while its code breaks a rule?
 - [rational](https://github.com/copyleftdev/rational) [Python]: AI cost, with the vibes removed. Exact-rational models + a live calculator for the 8 LLM inference-cost decisions every agent builder faces — model choice, routing, self-host, the reasoning-token tax, cascades, caching, and the O(K²) agent loop. Every number reproducible.
 - [runs-on-compute](https://github.com/copyleftdev/runs-on-compute) [Python]: A curated, living directory of open-source AI tools that run on inference — and how to fund the people who build them. Published by TokenTip.
 - [smesh-crawler](https://github.com/copyleftdev/smesh-crawler) [Rust]: Agent-orchestrated web crawler for exact evidence and historical changepoints—with deterministic policy, robots compliance, and local MCP support.
@@ -123,11 +125,11 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [copyleftdev](https://github.com/copyleftdev/copyleftdev) [Python]: Systems-level software engineer building security tools, developer infrastructure, and AI-native systems in Rust, Go, and Zig. 560+ open source repositories.
 - [cowiki-rs](https://github.com/copyleftdev/cowiki-rs) [Rust]: Formally verified spreading activation primitives for the Co-Wiki architecture (Shomo, 2026). 7 Rust crates, 113 tests, 0 unsafe.
 - [devto-mcp](https://github.com/copyleftdev/devto-mcp) [Rust]: An MCP server for authorship on dev.to, with the platform's real rules built in — offline validation, rate-budget pacing, and a capability gate dev.to's unscoped API key cannot provide.
+- [halfstep](https://github.com/copyleftdev/halfstep) [JavaScript]: A portable server rack an AI agent designed in Ringwright, shown as a one-screen site that comes apart as you scroll.
 - [hearth](https://github.com/copyleftdev/hearth) [HTML]: Put AI compute in the 82 million houses that already have a grid connection. An exact-arithmetic feasibility study of residential AI inference as an alternative to the data center buildout.
 - [humanlang](https://github.com/copyleftdev/humanlang) [Shell]: 37 programming languages, one human intent. Token bucket rate limiter implemented across 60 years of languages (1957-2016) — proving that human language is the ultimate source code.
 - [kitboga](https://github.com/copyleftdev/kitboga) [HTML]: Defensive Claude Code scam-baiting agent harness with personas, stall tactics, anti-detection, session state, intel extraction, and call QA.
 - [nim-toon](https://github.com/copyleftdev/nim-toon) [Nim]: Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows.
-- [pulsefold](https://github.com/copyleftdev/pulsefold) [Rust]: A playable replay debugger: can an AI agent's instruction canary stay exact while its code breaks a rule?
 - [skillexec](https://github.com/copyleftdev/skillexec) [Rust]: A binary container for agent skills: SKILL.md compiled into a signed, tiered, content-addressed graph — with capability-gated wasm segments and an organization compiler.
 - [stretch](https://github.com/copyleftdev/stretch) [Rust]: MCP control plane kernel — routes intents through policy, federates upstream MCP servers, and reasons with Claude Opus 4.7. Named after IBM Project Stretch (IBM 7030, 1961).
 - [supercast](https://github.com/copyleftdev/supercast) [Rust]: Rust primitives for probabilistic forecasting and AI agents: Bayesian updates, calibration, scoring, decision theory, and auditable journals.
@@ -158,6 +160,8 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [interview-with-a-binary-media](https://github.com/copyleftdev/interview-with-a-binary-media): Media for I Interviewed an Executable. It Had Notes. — cover art, replay stills, and video. No executable source or raw telemetry.
 - [invariantd-site](https://github.com/copyleftdev/invariantd-site) [HTML]: Marketing site for invariantd.com — video-first landing
 - [jane-got-skills](https://github.com/copyleftdev/jane-got-skills) [Python]: Jane Street personas and practice skills for Claude Code, grounded in public sources and gated by verbatim-quote, speaker-attribution and compiled-snippet checks. Not affiliated with Jane Street.
+- [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) [HTML]: Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via bento-calc, solver gated against MILP.
+- [paint-planet](https://github.com/copyleftdev/paint-planet) [HTML]: Bright co-op colour game for little kids: paint the planet, wake the creatures. One HTML file, tablet + multi-touch.
 - [pipeflow](https://github.com/copyleftdev/pipeflow) [Python]: 
 - [rime](https://github.com/copyleftdev/rime) [Rust]: Lock-free delta-xDS control plane for Envoy. Incremental updates, zero-copy fan-out, content-addressed versioning — the performant Rust alternative to go-control-plane.
 - [seuil-bench](https://github.com/copyleftdev/seuil-bench) [HTML]: Seuil Proof of Rigor — WASM benchmark visualization
@@ -176,4 +180,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-11-28 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-11-30 06:39 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

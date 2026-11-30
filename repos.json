@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-29 06:27 UTC",
+  "generated": "2026-11-30 06:39 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 123,
+  "count": 127,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -637,7 +637,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-11-29T06:18:11Z",
+      "pushed": "2026-11-30T06:26:36Z",
       "category": "devtools"
     },
     {
@@ -771,6 +771,21 @@
       "created": "2026-08-05T04:44:29Z",
       "pushed": "2026-11-23T14:36:19Z",
       "category": "systems"
+    },
+    {
+      "name": "pulsefold",
+      "url": "https://github.com/copyleftdev/pulsefold",
+      "description": "A playable replay debugger: can an AI agent's instruction canary stay exact while its code breaks a rule?",
+      "language": "Rust",
+      "topics": [
+        "dst",
+        "testing"
+      ],
+      "stars": 1,
+      "archived": false,
+      "created": "2026-11-26T07:27:07Z",
+      "pushed": "2026-11-26T14:31:40Z",
+      "category": "ai"
     },
     {
       "name": "rational",
@@ -1253,7 +1268,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-11-29T04:23:42Z",
+      "pushed": "2026-11-30T04:26:13Z",
       "category": "ai"
     },
     {
@@ -1543,6 +1558,18 @@
       "category": "devtools"
     },
     {
+      "name": "halfstep",
+      "url": "https://github.com/copyleftdev/halfstep",
+      "description": "A portable server rack an AI agent designed in Ringwright, shown as a one-screen site that comes apart as you scroll.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-11-30T01:46:32Z",
+      "pushed": "2026-11-30T02:00:09Z",
+      "category": "ai"
+    },
+    {
       "name": "hawaii-influencer-house",
       "url": "https://github.com/copyleftdev/hawaii-influencer-house",
       "description": "Can a ten-bedroom creator house in Hawaii pay for itself? An exact-arithmetic feasibility model where no figure was produced by a language model. Powered by Bento.",
@@ -1794,7 +1821,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-11-29T05:41:17Z",
+      "pushed": "2026-11-30T05:43:14Z",
       "category": "security"
     },
     {
@@ -1891,6 +1918,22 @@
       "category": "devtools"
     },
     {
+      "name": "market-data-rangefinder",
+      "url": "https://github.com/copyleftdev/market-data-rangefinder",
+      "description": "Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via bento-calc, solver gated against MILP.",
+      "language": "HTML",
+      "topics": [
+        "algorithmic-trading",
+        "market-data",
+        "optimization"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-11-29T07:17:23Z",
+      "pushed": "2026-11-29T13:22:33Z",
+      "category": "systems"
+    },
+    {
       "name": "nim-toon",
       "url": "https://github.com/copyleftdev/nim-toon",
       "description": "Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows.",
@@ -1962,6 +2005,20 @@
       "category": "devtools"
     },
     {
+      "name": "paint-planet",
+      "url": "https://github.com/copyleftdev/paint-planet",
+      "description": "Bright co-op colour game for little kids: paint the planet, wake the creatures. One HTML file, tablet + multi-touch.",
+      "language": "HTML",
+      "topics": [
+        "educational-game"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-11-30T00:48:34Z",
+      "pushed": "2026-11-30T00:48:39Z",
+      "category": "systems"
+    },
+    {
       "name": "pegrep",
       "url": "https://github.com/copyleftdev/pegrep",
       "description": "Text and structural search with readable PEG patterns, typed captures, and JSON output.",
@@ -2016,21 +2073,6 @@
       "category": "systems"
     },
     {
-      "name": "pulsefold",
-      "url": "https://github.com/copyleftdev/pulsefold",
-      "description": "A playable replay debugger: can an AI agent's instruction canary stay exact while its code breaks a rule?",
-      "language": "Rust",
-      "topics": [
-        "dst",
-        "testing"
-      ],
-      "stars": 0,
-      "archived": false,
-      "created": "2026-11-26T07:27:07Z",
-      "pushed": "2026-11-26T14:31:40Z",
-      "category": "ai"
-    },
-    {
       "name": "r30rg",
       "url": "https://github.com/copyleftdev/r30rg",
       "description": "Chaos & adversarial testing framework for Arbitrum rollup stacks \u2014 deterministic simulation + live Docker fault injection. Same seed = same chaos = reproducible bugs.",
@@ -2074,6 +2116,27 @@
       "created": "2026-05-14T14:28:04Z",
       "pushed": "2026-07-19T23:39:54Z",
       "category": "systems"
+    },
+    {
+      "name": "ringwright",
+      "url": "https://github.com/copyleftdev/ringwright",
+      "description": "Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export CAD models you can keep working on.",
+      "language": "Rust",
+      "topics": [
+        "3d-modeling",
+        "ai-tools",
+        "cad",
+        "design-automation",
+        "engineering",
+        "mcp",
+        "parametric-design",
+        "rust"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-11-29T19:23:53Z",
+      "pushed": "2026-11-29T23:53:24Z",
+      "category": "devtools"
     },
     {
       "name": "seiche",
@@ -2490,7 +2553,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-30T18:30:20Z",
-      "pushed": "2026-10-19T06:15:01Z",
+      "pushed": "2026-11-30T06:27:30Z",
       "category": "security"
     },
     {
@@ -2601,7 +2664,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-11-29T04:45:19Z",
+      "pushed": "2026-11-30T04:44:23Z",
       "category": "security"
     },
     {
