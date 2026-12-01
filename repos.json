@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30 06:39 UTC",
+  "generated": "2026-12-01 06:39 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -590,6 +590,39 @@
       "category": "absurd"
     },
     {
+      "name": "hook-bin",
+      "url": "https://github.com/copyleftdev/hook-bin",
+      "description": "Single-binary webhook inbox \u2014 capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.",
+      "language": "Rust",
+      "topics": [
+        "api-testing",
+        "axum",
+        "cli-tool",
+        "developer-tools",
+        "devtools",
+        "http-debugging",
+        "http-inspector",
+        "ngrok-alternative",
+        "request-bin",
+        "rust",
+        "self-hosted",
+        "single-binary",
+        "sqlite",
+        "webhook",
+        "webhook-debugger",
+        "webhook-inspector",
+        "webhook-receiver",
+        "webhook-relay",
+        "webhook-testing",
+        "zero-dependency"
+      ],
+      "stars": 1,
+      "archived": false,
+      "created": "2026-02-06T09:33:27Z",
+      "pushed": "2026-07-19T23:39:36Z",
+      "category": "devtools"
+    },
+    {
       "name": "jevlin",
       "url": "https://github.com/copyleftdev/jevlin",
       "description": "Zig SDK for TypeSafe AI's Jev decision API. Typed classification, scoring and yes/no probabilities with bounded buffers, retries and deadlines.",
@@ -637,7 +670,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-11-30T06:26:36Z",
+      "pushed": "2026-12-01T06:25:38Z",
       "category": "devtools"
     },
     {
@@ -1268,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-11-30T04:26:13Z",
+      "pushed": "2026-12-01T04:30:31Z",
       "category": "ai"
     },
     {
@@ -1633,39 +1666,6 @@
       "category": "ai"
     },
     {
-      "name": "hook-bin",
-      "url": "https://github.com/copyleftdev/hook-bin",
-      "description": "Single-binary webhook inbox \u2014 capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.",
-      "language": "Rust",
-      "topics": [
-        "api-testing",
-        "axum",
-        "cli-tool",
-        "developer-tools",
-        "devtools",
-        "http-debugging",
-        "http-inspector",
-        "ngrok-alternative",
-        "request-bin",
-        "rust",
-        "self-hosted",
-        "single-binary",
-        "sqlite",
-        "webhook",
-        "webhook-debugger",
-        "webhook-inspector",
-        "webhook-receiver",
-        "webhook-relay",
-        "webhook-testing",
-        "zero-dependency"
-      ],
-      "stars": 0,
-      "archived": false,
-      "created": "2026-02-06T09:33:27Z",
-      "pushed": "2026-07-19T23:39:36Z",
-      "category": "devtools"
-    },
-    {
       "name": "humanitas",
       "url": "https://github.com/copyleftdev/humanitas",
       "description": "Unofficial Effect-native TypeScript SDK for the Humana Data Exchange APIs (Apigee + FHIR R4).",
@@ -1821,7 +1821,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-11-30T05:43:14Z",
+      "pushed": "2026-12-01T05:48:18Z",
       "category": "security"
     },
     {
@@ -1930,7 +1930,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-11-29T13:22:33Z",
+      "pushed": "2026-11-30T13:24:42Z",
       "category": "systems"
     },
     {
@@ -2664,7 +2664,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-11-30T04:44:23Z",
+      "pushed": "2026-12-01T05:10:16Z",
       "category": "security"
     },
     {

@@ -215,6 +215,13 @@
     },
     {
       "@type": "SoftwareSourceCode",
+      "name": "hook-bin",
+      "codeRepository": "https://github.com/copyleftdev/hook-bin",
+      "description": "Single-binary webhook inbox \u2014 capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.",
+      "programmingLanguage": "Rust"
+    },
+    {
+      "@type": "SoftwareSourceCode",
       "name": "jevlin",
       "codeRepository": "https://github.com/copyleftdev/jevlin",
       "description": "Zig SDK for TypeSafe AI's Jev decision API. Typed classification, scoring and yes/no probabilities with bounded buffers, retries and deadlines.",
@@ -471,13 +478,6 @@
       "codeRepository": "https://github.com/copyleftdev/dev-to-comment-hustle",
       "description": "Evidence file: a DEV comment-spam campaign traced to a legitimate SaaS affiliate link. Not malware \u2014 the economics are the vulnerability. 15 raw captures, 6 diagrams, reproduce script.",
       "programmingLanguage": "Shell"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "devto-mcp",
-      "codeRepository": "https://github.com/copyleftdev/devto-mcp",
-      "description": "An MCP server for authorship on dev.to, with the platform's real rules built in \u2014 offline validation, rate-budget pacing, and a capability gate dev.to's unscoped API key cannot provide.",
-      "programmingLanguage": "Rust"
     }
   ]
 }
@@ -716,6 +716,11 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <p>Specification-first developer portal: modular OpenAPI 3.1 + AsyncAPI 3.1 sharing one domain model, an enforced error registry, and CI that can actually fail.</p>
       </li>
       <li>
+        <a href="https://github.com/copyleftdev/hook-bin"><code>hook-bin</code></a>
+        <span class="lang">Rust</span><span class="stars" title="stars">★ 1</span>
+        <p>Single-binary webhook inbox — capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.</p>
+      </li>
+      <li>
         <a href="https://github.com/copyleftdev/jevlin"><code>jevlin</code></a>
         <span class="lang">Zig</span><span class="stars" title="stars">★ 1</span>
         <p>Zig SDK for TypeSafe AI&#x27;s Jev decision API. Typed classification, scoring and yes/no probabilities with bounded buffers, retries and deadlines.</p>
@@ -779,11 +784,6 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <a href="https://github.com/copyleftdev/gemma-4-challenge"><code>gemma-4-challenge</code></a>
         <span class="lang">Python</span>
         <p>Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence</p>
-      </li>
-      <li>
-        <a href="https://github.com/copyleftdev/hook-bin"><code>hook-bin</code></a>
-        <span class="lang">Rust</span>
-        <p>Single-binary webhook inbox — capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.</p>
       </li>
       <li>
         <a href="https://github.com/copyleftdev/jevwright"><code>jevwright</code></a>
@@ -1223,14 +1223,14 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
 
   <h2>Recently pushed</h2>
   <ul class="plain">
+      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-12-01T06:25:38Z">2026-12-01</time></li>
+      <li><a href="https://github.com/copyleftdev/kilo-data"><code>kilo-data</code></a> <time datetime="2026-12-01T05:48:18Z">2026-12-01</time></li>
+      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-12-01T05:10:16Z">2026-12-01</time></li>
+      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-12-01T04:30:31Z">2026-12-01</time></li>
+      <li><a href="https://github.com/copyleftdev/market-data-rangefinder"><code>market-data-rangefinder</code></a> <time datetime="2026-11-30T13:24:42Z">2026-11-30</time></li>
       <li><a href="https://github.com/copyleftdev/totp-rfc"><code>totp-rfc</code></a> <time datetime="2026-11-30T06:27:30Z">2026-11-30</time></li>
-      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-11-30T06:26:36Z">2026-11-30</time></li>
-      <li><a href="https://github.com/copyleftdev/kilo-data"><code>kilo-data</code></a> <time datetime="2026-11-30T05:43:14Z">2026-11-30</time></li>
-      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-11-30T04:44:23Z">2026-11-30</time></li>
-      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-11-30T04:26:13Z">2026-11-30</time></li>
       <li><a href="https://github.com/copyleftdev/halfstep"><code>halfstep</code></a> <time datetime="2026-11-30T02:00:09Z">2026-11-30</time></li>
       <li><a href="https://github.com/copyleftdev/paint-planet"><code>paint-planet</code></a> <time datetime="2026-11-30T00:48:39Z">2026-11-30</time></li>
-      <li><a href="https://github.com/copyleftdev/ringwright"><code>ringwright</code></a> <time datetime="2026-11-29T23:53:24Z">2026-11-29</time></li>
   </ul>
 
   <h2>Elsewhere</h2>
@@ -1245,7 +1245,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
   </ul>
 
   <footer>
-    <p>Last generated 2026-11-30 06:39 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
+    <p>Last generated 2026-12-01 06:39 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
     <p>This page is self-published and describes its author. Every claim about a repository links to that repository; treat the rest as self-description.</p>
   </footer>
 </main>
