@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 06:39 UTC",
+  "generated": "2026-12-02 06:39 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -670,7 +670,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-01T06:25:38Z",
+      "pushed": "2026-12-02T06:25:32Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-01T04:30:31Z",
+      "pushed": "2026-12-02T04:30:40Z",
       "category": "ai"
     },
     {
@@ -1821,7 +1821,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-01T05:48:18Z",
+      "pushed": "2026-12-02T05:46:55Z",
       "category": "security"
     },
     {
@@ -1930,7 +1930,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-11-30T13:24:42Z",
+      "pushed": "2026-12-01T13:30:14Z",
       "category": "systems"
     },
     {
@@ -2664,7 +2664,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-01T05:10:16Z",
+      "pushed": "2026-12-02T05:16:47Z",
       "category": "security"
     },
     {
