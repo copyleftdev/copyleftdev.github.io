@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02 06:39 UTC",
+  "generated": "2026-12-03 06:40 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 127,
+  "count": 128,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -118,6 +118,32 @@
       "category": "ai"
     },
     {
+      "name": "nasa-power-of-ten-skill",
+      "url": "https://github.com/copyleftdev/nasa-power-of-ten-skill",
+      "description": "Unofficial portable Claude Code and Codex skill for NASA/JPL Power of Ten code reviews.",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "c",
+        "claude-code",
+        "coding-standards",
+        "cpp",
+        "embedded-systems",
+        "jpl",
+        "nasa",
+        "openai-codex",
+        "power-of-ten",
+        "safety-critical",
+        "software-reliability",
+        "static-analysis"
+      ],
+      "stars": 4,
+      "archived": false,
+      "created": "2026-08-08T00:53:20Z",
+      "pushed": "2026-08-08T00:56:03Z",
+      "category": "ai"
+    },
+    {
       "name": "tailx",
       "url": "https://github.com/copyleftdev/tailx",
       "description": "Live system cognition engine. Reimagines tail from \"show me lines\" to \"what's happening, what matters, and why?\" Auto-detects log formats, groups patterns, detects anomalies, reconstructs traces, outputs structured JSON for AI agents. 144 KB. Zero config. 69K events/sec.",
@@ -180,32 +206,6 @@
       "created": "2026-05-30T19:22:07Z",
       "pushed": "2026-07-19T19:11:32Z",
       "category": "security"
-    },
-    {
-      "name": "nasa-power-of-ten-skill",
-      "url": "https://github.com/copyleftdev/nasa-power-of-ten-skill",
-      "description": "Unofficial portable Claude Code and Codex skill for NASA/JPL Power of Ten code reviews.",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "c",
-        "claude-code",
-        "coding-standards",
-        "cpp",
-        "embedded-systems",
-        "jpl",
-        "nasa",
-        "openai-codex",
-        "power-of-ten",
-        "safety-critical",
-        "software-reliability",
-        "static-analysis"
-      ],
-      "stars": 3,
-      "archived": false,
-      "created": "2026-08-08T00:53:20Z",
-      "pushed": "2026-08-08T00:56:03Z",
-      "category": "ai"
     },
     {
       "name": "palimpsest",
@@ -670,7 +670,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-02T06:25:32Z",
+      "pushed": "2026-12-03T06:25:51Z",
       "category": "devtools"
     },
     {
@@ -817,7 +817,7 @@
       "stars": 1,
       "archived": false,
       "created": "2026-11-26T07:27:07Z",
-      "pushed": "2026-11-26T14:31:40Z",
+      "pushed": "2026-12-03T05:51:51Z",
       "category": "ai"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-02T04:30:40Z",
+      "pushed": "2026-12-03T04:30:00Z",
       "category": "ai"
     },
     {
@@ -1552,6 +1552,18 @@
       "created": "2026-07-02T21:12:15Z",
       "pushed": "2026-07-19T23:39:31Z",
       "category": "absurd"
+    },
+    {
+      "name": "faker-pet-names",
+      "url": "https://github.com/copyleftdev/faker-pet-names",
+      "description": "Seeded dog and cat names for Python Faker from screened public-domain Seattle data",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-02T07:32:01Z",
+      "pushed": "2026-12-02T07:35:44Z",
+      "category": "systems"
     },
     {
       "name": "gashammer",
@@ -1821,7 +1833,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-02T05:46:55Z",
+      "pushed": "2026-12-03T05:49:38Z",
       "category": "security"
     },
     {
@@ -1930,7 +1942,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-01T13:30:14Z",
+      "pushed": "2026-12-02T13:30:03Z",
       "category": "systems"
     },
     {
@@ -2664,7 +2676,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-02T05:16:47Z",
+      "pushed": "2026-12-03T04:51:53Z",
       "category": "security"
     },
     {

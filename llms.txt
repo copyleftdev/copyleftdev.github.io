@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 127
+- Original public repositories: 128
 - Followers: 253
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -153,6 +153,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [datamuta](https://github.com/copyleftdev/datamuta) [Rust]: Experimental Rust database migration runtime with recoverable execution and native data verification
 - [deflect-rs](https://github.com/copyleftdev/deflect-rs) [Rust]: Composable, kernel-adjacent DDoS-mitigation primitives in Rust — rate limiting, SYN cookies, signatures, reflection/amplification defense, learned fingerprints, nftables enforcement, flow telemetry, and upstream RTBH.
 - [does-the-grid-bind](https://github.com/copyleftdev/does-the-grid-bind) [Python]: Does the grid bind? An invariant audit of the AI energization gap — the conclusion is ~80% likely right, and most of its stated reasons are wrong. TLA+, exact rational arithmetic, 86 provenance-tagged parameters.
+- [faker-pet-names](https://github.com/copyleftdev/faker-pet-names) [Python]: Seeded dog and cat names for Python Faker from screened public-domain Seattle data
 - [gashammer](https://github.com/copyleftdev/gashammer) [Rust]: Adversarial load testing and correctness verification for Arbitrum Nitro rollup infrastructure. Built by @copyleftdev. Hat tip to @PlasmaPower and the @OffchainLabs engineering team.
 - [hcbt](https://github.com/copyleftdev/hcbt) [Python]: Backtester with exact integer money on a TigerBeetle-derived ledger. Strategies in any language, Backtesting.py parity, quote fills, JSON Lines events. Binaries only.
 - [humanitas](https://github.com/copyleftdev/humanitas) [TypeScript]: Unofficial Effect-native TypeScript SDK for the Humana Data Exchange APIs (Apigee + FHIR R4).
@@ -180,4 +181,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-01 06:39 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-03 06:40 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
