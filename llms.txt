@@ -9,8 +9,8 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 129
-- Followers: 252
+- Original public repositories: 131
+- Followers: 253
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
 
@@ -59,6 +59,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [mesh-conductor-spec](https://github.com/copyleftdev/mesh-conductor-spec) [Python]: A proven-with-math design for keeping critical jobs running when a machine dies, without ever letting two machines do the same job at once.
 - [seiche](https://github.com/copyleftdev/seiche) [Rust]: Height-ordered incremental computation DAG, cutoff propagation, O(1) incremental folds, idempotent delta algebra, sequence-gap book reconstruction, and VOPR simulation testing for prediction-market orderbooks.
 - [seuil-rs](https://github.com/copyleftdev/seuil-rs) [Rust]: A complete, safe JSONata implementation in Rust — JSON query, transform, and expression evaluation
+- [slop-reflection](https://github.com/copyleftdev/slop-reflection): Before AI, we made our slop by hand: editorial source and reusable cover artwork
 - [solve-score](https://github.com/copyleftdev/solve-score) [Rust]: Independent Rust implementation of SOLVE v0.5, Irregular's rubric for scoring vulnerability-discovery and exploit-development difficulty. Reproduces all 16 published DownUnderCTF calibration assessments.
 - [squib](https://github.com/copyleftdev/squib) [Rust]: Trust-scheduling execution fabric: run untrusted workloads in tiered disposable sandboxes (Firecracker microVM / gVisor / Xen) and emit host-sourced, tamper-evident evidence.
 - [totp-rfc](https://github.com/copyleftdev/totp-rfc) [Rust]: Security-hardened, allocation-free no_std HOTP/TOTP for Rust with strict RFC 4226/6238 behavior and constant-time verification.
@@ -92,6 +93,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [overpunch-rx](https://github.com/copyleftdev/overpunch-rx) [Rust]: Fast, allocation-free Rust library for signed overpunch and zoned decimal encoding/decoding. ASCII/EBCDIC, exact decimals, fixed-width COBOL/mainframe records, and no_std.
 - [oxide-ci](https://github.com/copyleftdev/oxide-ci) [Rust]: A modern, extensible, high-performance CI/CD engine written in Rust.
 - [pegrep](https://github.com/copyleftdev/pegrep) [Rust]: Text and structural search with readable PEG patterns, typed captures, and JSON output.
+- [phobos](https://github.com/copyleftdev/phobos) [Python]: Can fear and greed leave a measurable footprint in markets? PHOBOS is a Rust research project built to test the idea—and find out when an apparent opportunity is just an illusion.
 - [pi-mini-rack](https://github.com/copyleftdev/pi-mini-rack): Cost-optimized 10-inch Raspberry Pi cluster rack builds (–). Four verified BOMs with PoE+ switch, DeskPi RackMate, and UPS. MILP-optimized pricing.
 - [r30rg](https://github.com/copyleftdev/r30rg) [Rust]: Chaos & adversarial testing framework for Arbitrum rollup stacks — deterministic simulation + live Docker fault injection. Same seed = same chaos = reproducible bugs.
 - [ringwright](https://github.com/copyleftdev/ringwright) [Rust]: Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export CAD models you can keep working on.
@@ -182,4 +184,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-04 06:28 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-05 06:26 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

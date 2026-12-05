@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04 06:28 UTC",
+  "generated": "2026-12-05 06:26 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 129,
+  "count": 131,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-04T06:19:37Z",
+      "pushed": "2026-12-05T06:17:12Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-04T04:22:34Z",
+      "pushed": "2026-12-05T04:22:54Z",
       "category": "ai"
     },
     {
@@ -1942,7 +1942,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-03T13:29:58Z",
+      "pushed": "2026-12-04T13:23:42Z",
       "category": "systems"
     },
     {
@@ -2067,6 +2067,27 @@
       "archived": false,
       "created": "2026-09-12T03:24:56Z",
       "pushed": "2026-09-12T04:28:25Z",
+      "category": "devtools"
+    },
+    {
+      "name": "phobos",
+      "url": "https://github.com/copyleftdev/phobos",
+      "description": "Can fear and greed leave a measurable footprint in markets? PHOBOS is a Rust research project built to test the idea\u2014and find out when an apparent opportunity is just an illusion.",
+      "language": "Python",
+      "topics": [
+        "ai-assisted-development",
+        "behavioral-finance",
+        "deterministic-simulation",
+        "numerical-methods",
+        "open-science",
+        "quantitative-finance",
+        "reproducible-research",
+        "rust"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-04T16:18:57Z",
+      "pushed": "2026-12-04T16:47:30Z",
       "category": "devtools"
     },
     {
@@ -2284,6 +2305,18 @@
       "created": "2026-09-16T04:12:15Z",
       "pushed": "2026-09-16T23:47:02Z",
       "category": "ai"
+    },
+    {
+      "name": "slop-reflection",
+      "url": "https://github.com/copyleftdev/slop-reflection",
+      "description": "Before AI, we made our slop by hand: editorial source and reusable cover artwork",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-04T18:50:00Z",
+      "pushed": "2026-12-04T19:35:56Z",
+      "category": "security"
     },
     {
       "name": "solve-score",
@@ -2696,7 +2729,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-04T04:44:15Z",
+      "pushed": "2026-12-05T04:36:29Z",
       "category": "security"
     },
     {
