@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07 06:38 UTC",
+  "generated": "2026-12-08 06:28 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 134,
+  "count": 135,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -419,7 +419,7 @@
       "stars": 2,
       "archived": false,
       "created": "2026-08-05T04:44:29Z",
-      "pushed": "2026-11-23T14:36:19Z",
+      "pushed": "2026-12-07T14:35:02Z",
       "category": "systems"
     },
     {
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-07T06:25:58Z",
+      "pushed": "2026-12-08T06:19:17Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-07T04:25:53Z",
+      "pushed": "2026-12-08T04:23:30Z",
       "category": "ai"
     },
     {
@@ -1811,6 +1811,25 @@
       "category": "devtools"
     },
     {
+      "name": "kalshi-honest-tools",
+      "url": "https://github.com/copyleftdev/kalshi-honest-tools",
+      "description": "Honest, exact Kalshi tools: fee & breakeven calculator, settlement explainer, plain-English guide. No signals, no hype.",
+      "language": "Python",
+      "topics": [
+        "calculator",
+        "kalshi",
+        "open-source",
+        "prediction-markets",
+        "static-site",
+        "trading-fees"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-07T17:30:14Z",
+      "pushed": "2026-12-07T18:20:35Z",
+      "category": "security"
+    },
+    {
       "name": "kalshi-kernel",
       "url": "https://github.com/copyleftdev/kalshi-kernel",
       "description": "Unofficial safety-focused MCP kernel for Kalshi market workflows",
@@ -1852,7 +1871,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-07T05:42:34Z",
+      "pushed": "2026-12-08T05:41:13Z",
       "category": "security"
     },
     {
@@ -1961,7 +1980,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-06T13:22:13Z",
+      "pushed": "2026-12-07T13:24:20Z",
       "category": "systems"
     },
     {
@@ -2781,7 +2800,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-07T04:42:42Z",
+      "pushed": "2026-12-08T04:37:22Z",
       "category": "security"
     },
     {
