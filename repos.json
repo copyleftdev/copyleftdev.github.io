@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08 06:28 UTC",
+  "generated": "2026-12-09 06:35 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 135,
+  "count": 136,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-08T06:19:17Z",
+      "pushed": "2026-12-09T06:22:08Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-08T04:23:30Z",
+      "pushed": "2026-12-09T04:28:27Z",
       "category": "ai"
     },
     {
@@ -1678,6 +1678,23 @@
       "category": "ai"
     },
     {
+      "name": "hoa-rs",
+      "url": "https://github.com/copyleftdev/hoa-rs",
+      "description": "Composable Rust primitives for Jev's System One API and the A2A 1.0 protocol: types, validators, codecs, transport and limits.",
+      "language": "Rust",
+      "topics": [
+        "a2a",
+        "agents",
+        "jev",
+        "rust"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-09T05:39:38Z",
+      "pushed": "2026-12-09T06:21:32Z",
+      "category": "systems"
+    },
+    {
       "name": "humanitas",
       "url": "https://github.com/copyleftdev/humanitas",
       "description": "Unofficial Effect-native TypeScript SDK for the Humana Data Exchange APIs (Apigee + FHIR R4).",
@@ -1871,7 +1888,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-08T05:41:13Z",
+      "pushed": "2026-12-09T05:44:41Z",
       "category": "security"
     },
     {
@@ -1980,7 +1997,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-07T13:24:20Z",
+      "pushed": "2026-12-08T13:23:27Z",
       "category": "systems"
     },
     {
@@ -2800,7 +2817,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-08T04:37:22Z",
+      "pushed": "2026-12-09T04:41:50Z",
       "category": "security"
     },
     {
