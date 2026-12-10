@@ -132,6 +132,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [devto-mcp](https://github.com/copyleftdev/devto-mcp) [Rust]: An MCP server for authorship on dev.to, with the platform's real rules built in — offline validation, rate-budget pacing, and a capability gate dev.to's unscoped API key cannot provide.
 - [halfstep](https://github.com/copyleftdev/halfstep) [JavaScript]: A portable server rack an AI agent designed in Ringwright, shown as a one-screen site that comes apart as you scroll.
 - [hearth](https://github.com/copyleftdev/hearth) [HTML]: Put AI compute in the 82 million houses that already have a grid connection. An exact-arithmetic feasibility study of residential AI inference as an alternative to the data center buildout.
+- [hoa-rs](https://github.com/copyleftdev/hoa-rs) [Rust]: Unofficial Rust crates for TypeSafe's Jev (System One API) and the A2A 1.0 agent protocol: typed answers, validators, bounded transport. Independent; not affiliated with TypeSafe.
 - [humanlang](https://github.com/copyleftdev/humanlang) [Shell]: 37 programming languages, one human intent. Token bucket rate limiter implemented across 60 years of languages (1957-2016) — proving that human language is the ultimate source code.
 - [kitboga](https://github.com/copyleftdev/kitboga) [HTML]: Defensive Claude Code scam-baiting agent harness with personas, stall tactics, anti-detection, session state, intel extraction, and call QA.
 - [nim-toon](https://github.com/copyleftdev/nim-toon) [Nim]: Nim implementation of TOON (Token-Oriented Object Notation): compact, human-readable JSON serialization and parsing for AI and LLM prompt workflows.
@@ -162,7 +163,6 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [faker-pet-names](https://github.com/copyleftdev/faker-pet-names) [Python]: Seeded dog and cat names for Python Faker from screened public-domain Seattle data
 - [gashammer](https://github.com/copyleftdev/gashammer) [Rust]: Adversarial load testing and correctness verification for Arbitrum Nitro rollup infrastructure. Built by @copyleftdev. Hat tip to @PlasmaPower and the @OffchainLabs engineering team.
 - [hcbt](https://github.com/copyleftdev/hcbt) [Python]: Backtester with exact integer money on a TigerBeetle-derived ledger. Strategies in any language, Backtesting.py parity, quote fills, JSON Lines events. Binaries only.
-- [hoa-rs](https://github.com/copyleftdev/hoa-rs) [Rust]: Composable Rust primitives for Jev's System One API and the A2A 1.0 protocol: types, validators, codecs, transport and limits.
 - [humanitas](https://github.com/copyleftdev/humanitas) [TypeScript]: Unofficial Effect-native TypeScript SDK for the Humana Data Exchange APIs (Apigee + FHIR R4).
 - [hypertiger](https://github.com/copyleftdev/hypertiger) [Rust]: Early alpha. A Hyperliquid kernel for Rust in TigerBeetle's style: no_std, no floats, deterministic simulation. Not ready for real money.
 - [interview-with-a-binary-media](https://github.com/copyleftdev/interview-with-a-binary-media): Media for I Interviewed an Executable. It Had Notes. — cover art, replay stills, and video. No executable source or raw telemetry.
@@ -189,4 +189,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-09 06:35 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-10 06:35 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
