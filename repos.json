@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-10 06:35 UTC",
+  "generated": "2026-12-11 06:34 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 136,
+  "count": 139,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-10T06:22:11Z",
+      "pushed": "2026-12-11T06:21:47Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-10T04:28:51Z",
+      "pushed": "2026-12-11T04:27:36Z",
       "category": "ai"
     },
     {
@@ -1866,6 +1866,28 @@
       "category": "devtools"
     },
     {
+      "name": "kaona",
+      "url": "https://github.com/copyleftdev/kaona",
+      "description": "Did the fix ship? What changed when a test disappeared? Kaona helps you follow Git history to the commit, file, or review behind the answer.",
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "code-provenance",
+        "git-history",
+        "mcp-server",
+        "release-engineering",
+        "repository-mining",
+        "rust",
+        "software-evolution",
+        "software-testing"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-11T03:07:22Z",
+      "pushed": "2026-12-11T06:26:19Z",
+      "category": "devtools"
+    },
+    {
       "name": "kilo-data",
       "url": "https://github.com/copyleftdev/kilo-data",
       "description": "Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and Arrow/Parquet releases",
@@ -2004,7 +2026,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-09T13:27:22Z",
+      "pushed": "2026-12-10T13:27:45Z",
       "category": "systems"
     },
     {
@@ -2737,6 +2759,39 @@
       "category": "ai"
     },
     {
+      "name": "veil-sdk",
+      "url": "https://github.com/copyleftdev/veil-sdk",
+      "description": "Keep vault secrets out of LLM prompts. VEIL is a Rust SDK that lets browser agents fill authorized web forms with passwords and private identifiers held by your application.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "browser-automation",
+        "data-redaction",
+        "llm",
+        "llm-security",
+        "privacy",
+        "rust",
+        "secrets-management"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-10T21:12:37Z",
+      "pushed": "2026-12-10T21:31:43Z",
+      "category": "ai"
+    },
+    {
+      "name": "veil-sdk-article",
+      "url": "https://github.com/copyleftdev/veil-sdk-article",
+      "description": "A DEV article on keeping passwords out of LLM prompts and verifying where browser agents fill them. Includes the cover image and a runnable Rust example.",
+      "language": null,
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-10T21:50:27Z",
+      "pushed": "2026-12-10T21:50:32Z",
+      "category": "ai"
+    },
+    {
       "name": "vervet",
       "url": "https://github.com/copyleftdev/vervet",
       "description": "AI-native adversary-emulation & breach-and-attack-simulation (BAS) instrument in Rust \u2014 atomic MITRE ATT&CK techniques an LLM can orchestrate, behind Ed25519-signed authorization scopes, emitting typed tamper-evident evidence.",
@@ -2824,7 +2879,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-10T04:42:21Z",
+      "pushed": "2026-12-11T04:40:54Z",
       "category": "security"
     },
     {
