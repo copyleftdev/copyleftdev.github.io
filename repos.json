@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11 06:34 UTC",
+  "generated": "2026-12-12 06:31 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -208,6 +208,39 @@
       "category": "security"
     },
     {
+      "name": "kahea",
+      "url": "https://github.com/copyleftdev/kahea",
+      "description": "OpenAPI testing and deterministic API fuzzing for AI agents\u2014catch contract bugs before unsafe calls with local-first sealed plans, MCP, and replayable evidence.",
+      "language": "Rust",
+      "topics": [
+        "ai-agents",
+        "api-fuzzing",
+        "api-security",
+        "api-testing",
+        "arazzo",
+        "cli",
+        "coding-agents",
+        "contract-testing",
+        "developer-tools",
+        "fuzz-testing",
+        "local-first",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "openapi",
+        "openapi3",
+        "postman-collection",
+        "property-based-testing",
+        "rest-api",
+        "rust"
+      ],
+      "stars": 3,
+      "archived": false,
+      "created": "2026-08-06T15:13:42Z",
+      "pushed": "2026-10-30T10:15:31Z",
+      "category": "ai"
+    },
+    {
       "name": "palimpsest",
       "url": "https://github.com/copyleftdev/palimpsest",
       "description": "Deterministic crawl kernel in Rust \u2014 same seed, identical crawl, identical replay. BoringSSL TLS impersonation (JA3/JA4), 17-patch CDP stealth mode, BLAKE3 content-addressed storage, WARC++ format, distributed crawling, RAG extraction. 288 tests, 15 crates, 10K pages proven.",
@@ -362,39 +395,6 @@
       "archived": false,
       "created": "2026-09-19T08:07:12Z",
       "pushed": "2026-09-19T15:15:17Z",
-      "category": "ai"
-    },
-    {
-      "name": "kahea",
-      "url": "https://github.com/copyleftdev/kahea",
-      "description": "OpenAPI testing and deterministic API fuzzing for AI agents\u2014catch contract bugs before unsafe calls with local-first sealed plans, MCP, and replayable evidence.",
-      "language": "Rust",
-      "topics": [
-        "ai-agents",
-        "api-fuzzing",
-        "api-security",
-        "api-testing",
-        "arazzo",
-        "cli",
-        "coding-agents",
-        "contract-testing",
-        "developer-tools",
-        "fuzz-testing",
-        "local-first",
-        "mcp",
-        "mcp-server",
-        "model-context-protocol",
-        "openapi",
-        "openapi3",
-        "postman-collection",
-        "property-based-testing",
-        "rest-api",
-        "rust"
-      ],
-      "stars": 2,
-      "archived": false,
-      "created": "2026-08-06T15:13:42Z",
-      "pushed": "2026-10-30T10:15:31Z",
       "category": "ai"
     },
     {
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-11T06:21:47Z",
+      "pushed": "2026-12-12T06:19:56Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-11T04:27:36Z",
+      "pushed": "2026-12-12T04:26:52Z",
       "category": "ai"
     },
     {
@@ -1917,7 +1917,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-10T05:44:59Z",
+      "pushed": "2026-12-12T05:43:25Z",
       "category": "security"
     },
     {
@@ -2026,7 +2026,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-10T13:27:45Z",
+      "pushed": "2026-12-11T13:26:52Z",
       "category": "systems"
     },
     {
@@ -2776,7 +2776,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-10T21:31:43Z",
+      "pushed": "2026-12-12T06:14:18Z",
       "category": "ai"
     },
     {
@@ -2879,7 +2879,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-11T04:40:54Z",
+      "pushed": "2026-12-12T04:48:59Z",
       "category": "security"
     },
     {
