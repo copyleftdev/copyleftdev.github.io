@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13 06:31 UTC",
+  "generated": "2026-12-14 06:45 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 139,
+  "count": 140,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -141,6 +141,39 @@
       "archived": false,
       "created": "2026-05-08T04:10:30Z",
       "pushed": "2026-11-21T07:41:11Z",
+      "category": "ai"
+    },
+    {
+      "name": "smesh-rust",
+      "url": "https://github.com/copyleftdev/smesh-rust",
+      "description": "Consensus without a center: a Rust protocol where agents coordinate through signals that diffuse, decay and get reinforced. A2A v1.0 gateway, QUIC P2P mesh, plain-language agent routing, and a read-only prediction-market research mesh.",
+      "language": "Rust",
+      "topics": [
+        "a2a",
+        "agent-coordination",
+        "agent2agent",
+        "ai-agents",
+        "bio-inspired",
+        "claude",
+        "consensus",
+        "decentralized",
+        "distributed-systems",
+        "kalshi",
+        "llm",
+        "llm-agents",
+        "multi-agent",
+        "multi-agent-systems",
+        "p2p",
+        "prediction-markets",
+        "quantitative-finance",
+        "quic",
+        "rust",
+        "swarm-intelligence"
+      ],
+      "stars": 4,
+      "archived": false,
+      "created": "2026-01-06T04:22:20Z",
+      "pushed": "2026-11-10T20:36:02Z",
       "category": "ai"
     },
     {
@@ -272,39 +305,6 @@
       "created": "2026-04-12T02:02:33Z",
       "pushed": "2026-07-19T19:11:51Z",
       "category": "security"
-    },
-    {
-      "name": "smesh-rust",
-      "url": "https://github.com/copyleftdev/smesh-rust",
-      "description": "Consensus without a center: a Rust protocol where agents coordinate through signals that diffuse, decay and get reinforced. A2A v1.0 gateway, QUIC P2P mesh, plain-language agent routing, and a read-only prediction-market research mesh.",
-      "language": "Rust",
-      "topics": [
-        "a2a",
-        "agent-coordination",
-        "agent2agent",
-        "ai-agents",
-        "bio-inspired",
-        "claude",
-        "consensus",
-        "decentralized",
-        "distributed-systems",
-        "kalshi",
-        "llm",
-        "llm-agents",
-        "multi-agent",
-        "multi-agent-systems",
-        "p2p",
-        "prediction-markets",
-        "quantitative-finance",
-        "quic",
-        "rust",
-        "swarm-intelligence"
-      ],
-      "stars": 3,
-      "archived": false,
-      "created": "2026-01-06T04:22:20Z",
-      "pushed": "2026-11-10T20:36:02Z",
-      "category": "ai"
     },
     {
       "name": "vajra",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-13T06:19:56Z",
+      "pushed": "2026-12-14T06:27:50Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-13T04:27:15Z",
+      "pushed": "2026-12-14T04:30:43Z",
       "category": "ai"
     },
     {
@@ -1351,7 +1351,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-18T22:15:17Z",
-      "pushed": "2026-11-19T19:11:07Z",
+      "pushed": "2026-12-14T04:01:18Z",
       "category": "absurd"
     },
     {
@@ -1982,6 +1982,28 @@
       "category": "ai"
     },
     {
+      "name": "leet-a2a",
+      "url": "https://github.com/copyleftdev/leet-a2a",
+      "description": "ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through A2A specialist handoffs into a JSON-LD evidence graph.",
+      "language": "HTML",
+      "topics": [
+        "a2a",
+        "evidence-graph",
+        "json-ld",
+        "projectdiscovery",
+        "rust",
+        "security-automation",
+        "security-orchestration",
+        "subdomain-enumeration",
+        "subfinder"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-14T01:26:31Z",
+      "pushed": "2026-12-14T04:40:54Z",
+      "category": "devtools"
+    },
+    {
       "name": "leet-touch",
       "url": "https://github.com/copyleftdev/leet-touch",
       "description": "Touch every layer of Git and GitHub\u2014from first commit to platform engineering.",
@@ -2026,7 +2048,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-12T13:24:00Z",
+      "pushed": "2026-12-13T13:24:08Z",
       "category": "systems"
     },
     {
@@ -2272,7 +2294,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T19:23:53Z",
-      "pushed": "2026-11-29T23:53:24Z",
+      "pushed": "2026-12-14T03:45:00Z",
       "category": "devtools"
     },
     {
@@ -2776,7 +2798,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-12T23:40:20Z",
+      "pushed": "2026-12-14T03:57:11Z",
       "category": "ai"
     },
     {
@@ -2879,7 +2901,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-13T04:41:14Z",
+      "pushed": "2026-12-14T04:43:56Z",
       "category": "security"
     },
     {
