@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16 06:25 UTC",
+  "generated": "2026-12-17 06:26 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-16T06:16:09Z",
+      "pushed": "2026-12-17T06:16:47Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-16T04:21:58Z",
+      "pushed": "2026-12-17T04:22:26Z",
       "category": "ai"
     },
     {
@@ -1917,7 +1917,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-15T05:45:26Z",
+      "pushed": "2026-12-17T05:40:58Z",
       "category": "security"
     },
     {
@@ -1989,6 +1989,7 @@
       "topics": [
         "a2a",
         "evidence-graph",
+        "jev",
         "json-ld",
         "projectdiscovery",
         "rust",
@@ -2000,7 +2001,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-14T01:26:31Z",
-      "pushed": "2026-12-14T17:58:03Z",
+      "pushed": "2026-12-17T01:01:08Z",
       "category": "devtools"
     },
     {
@@ -2048,7 +2049,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-15T13:27:26Z",
+      "pushed": "2026-12-16T13:21:47Z",
       "category": "systems"
     },
     {
@@ -2798,7 +2799,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-16T06:15:12Z",
+      "pushed": "2026-12-16T19:25:26Z",
       "category": "ai"
     },
     {
@@ -2901,7 +2902,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-16T05:11:05Z",
+      "pushed": "2026-12-17T05:07:23Z",
       "category": "security"
     },
     {
