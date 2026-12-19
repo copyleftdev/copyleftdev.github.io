@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 140
+- Original public repositories: 141
 - Followers: 250
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -88,10 +88,11 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [entropyx](https://github.com/copyleftdev/entropyx) [Rust]: A forensic instrument for codebases. A quantifiable way to tell the truth.
 - [entropyx-survey](https://github.com/copyleftdev/entropyx-survey) [Rust]: A cartographic browser survey for entropyx: streaming scans over SSE, a printable plain-language brief, and the scoring kernel in WebAssembly.
 - [espnclock](https://github.com/copyleftdev/espnclock) [Rust]: Unofficial ESPN scoreboard CLI: pre/in/post game clock (NFL NBA MLB NHL UFC). Local SSE. No API key.
+- [gavel](https://github.com/copyleftdev/gavel) [Rust]: Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record
 - [gemma-4-challenge](https://github.com/copyleftdev/gemma-4-challenge) [Python]: Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence
 - [jevwright](https://github.com/copyleftdev/jevwright) [JavaScript]: Typed Jev decisions, native Playwright actions. Reusable browser automation with procedural and business UAT gyms.
 - [kalshi-kernel](https://github.com/copyleftdev/kalshi-kernel) [Go]: Unofficial safety-focused MCP kernel for Kalshi market workflows
-- [kaona](https://github.com/copyleftdev/kaona) [Rust]: Did the fix ship? What changed when a test disappeared? Kaona helps you follow Git history to the commit, file, or review behind the answer.
+- [kaona](https://github.com/copyleftdev/kaona) [Rust]: Git history investigation CLI and MCP server. Trace a fix to a release and inspect the commits, files, and reviews behind the answer.
 - [leet-a2a](https://github.com/copyleftdev/leet-a2a) [HTML]: ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through A2A specialist handoffs into a JSON-LD evidence graph.
 - [linux-archaeology-lab](https://github.com/copyleftdev/linux-archaeology-lab) [Shell]: Hands-on exercises for forgotten Linux pipe & stream commands — sample data, real exercises, Claude Code skill included.
 - [overpunch-rx](https://github.com/copyleftdev/overpunch-rx) [Rust]: Fast, allocation-free Rust library for signed overpunch and zoned decimal encoding/decoding. ASCII/EBCDIC, exact decimals, fixed-width COBOL/mainframe records, and no_std.
@@ -193,4 +194,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-18 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-19 06:23 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 06:25 UTC",
+  "generated": "2026-12-19 06:23 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 140,
+  "count": 141,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -695,7 +695,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-18T06:16:49Z",
+      "pushed": "2026-12-19T06:14:53Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1301,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-18T04:22:30Z",
+      "pushed": "2026-12-19T04:21:25Z",
       "category": "ai"
     },
     {
@@ -1591,6 +1591,31 @@
       "category": "systems"
     },
     {
+      "name": "gavel",
+      "url": "https://github.com/copyleftdev/gavel",
+      "description": "Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record",
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "command-line",
+        "grep",
+        "jev",
+        "llm",
+        "log-analysis",
+        "network-diagnostics",
+        "reproducibility",
+        "rust",
+        "text-classification",
+        "unix",
+        "unix-pipeline"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-18T19:36:15Z",
+      "pushed": "2026-12-19T05:43:28Z",
+      "category": "devtools"
+    },
+    {
       "name": "gemma-4-challenge",
       "url": "https://github.com/copyleftdev/gemma-4-challenge",
       "description": "Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence",
@@ -1868,7 +1893,7 @@
     {
       "name": "kaona",
       "url": "https://github.com/copyleftdev/kaona",
-      "description": "Did the fix ship? What changed when a test disappeared? Kaona helps you follow Git history to the commit, file, or review behind the answer.",
+      "description": "Git history investigation CLI and MCP server. Trace a fix to a release and inspect the commits, files, and reviews behind the answer.",
       "language": "Rust",
       "topics": [
         "cli",
@@ -1884,7 +1909,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-11T03:07:22Z",
-      "pushed": "2026-12-11T06:26:19Z",
+      "pushed": "2026-12-19T01:37:56Z",
       "category": "devtools"
     },
     {
@@ -1917,7 +1942,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-18T05:41:16Z",
+      "pushed": "2026-12-19T05:40:53Z",
       "category": "security"
     },
     {
@@ -2049,7 +2074,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-17T13:24:57Z",
+      "pushed": "2026-12-18T13:22:21Z",
       "category": "systems"
     },
     {
@@ -2799,7 +2824,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-18T00:54:34Z",
+      "pushed": "2026-12-18T18:38:03Z",
       "category": "ai"
     },
     {
@@ -2902,7 +2927,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-18T05:06:43Z",
+      "pushed": "2026-12-19T05:12:07Z",
       "category": "security"
     },
     {
