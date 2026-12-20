@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 06:23 UTC",
+  "generated": "2026-12-20 06:25 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -603,6 +603,31 @@
       "category": "security"
     },
     {
+      "name": "gavel",
+      "url": "https://github.com/copyleftdev/gavel",
+      "description": "Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record",
+      "language": "Rust",
+      "topics": [
+        "cli",
+        "command-line",
+        "grep",
+        "jev",
+        "llm",
+        "log-analysis",
+        "network-diagnostics",
+        "reproducibility",
+        "rust",
+        "text-classification",
+        "unix",
+        "unix-pipeline"
+      ],
+      "stars": 1,
+      "archived": false,
+      "created": "2026-12-18T19:36:15Z",
+      "pushed": "2026-12-19T05:43:28Z",
+      "category": "devtools"
+    },
+    {
       "name": "git-archaeology-lab",
       "url": "https://github.com/copyleftdev/git-archaeology-lab",
       "description": "Hands-on exercises for forgotten git commands \u2014 crafted history, real bugs, real bisect targets.",
@@ -695,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-19T06:14:53Z",
+      "pushed": "2026-12-20T06:14:59Z",
       "category": "devtools"
     },
     {
@@ -1301,7 +1326,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-19T04:21:25Z",
+      "pushed": "2026-12-20T04:21:43Z",
       "category": "ai"
     },
     {
@@ -1589,31 +1614,6 @@
       "created": "2026-03-06T14:36:43Z",
       "pushed": "2026-03-07T01:22:25Z",
       "category": "systems"
-    },
-    {
-      "name": "gavel",
-      "url": "https://github.com/copyleftdev/gavel",
-      "description": "Pipes that judge: jif, a grep-like Unix filter that asks Jev a typed question about each record",
-      "language": "Rust",
-      "topics": [
-        "cli",
-        "command-line",
-        "grep",
-        "jev",
-        "llm",
-        "log-analysis",
-        "network-diagnostics",
-        "reproducibility",
-        "rust",
-        "text-classification",
-        "unix",
-        "unix-pipeline"
-      ],
-      "stars": 0,
-      "archived": false,
-      "created": "2026-12-18T19:36:15Z",
-      "pushed": "2026-12-19T05:43:28Z",
-      "category": "devtools"
     },
     {
       "name": "gemma-4-challenge",
@@ -1942,7 +1942,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-19T05:40:53Z",
+      "pushed": "2026-12-20T05:42:10Z",
       "category": "security"
     },
     {
@@ -2074,7 +2074,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-18T13:22:21Z",
+      "pushed": "2026-12-19T13:21:42Z",
       "category": "systems"
     },
     {
@@ -2824,7 +2824,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-18T18:38:03Z",
+      "pushed": "2026-12-20T02:24:45Z",
       "category": "ai"
     },
     {
@@ -2927,7 +2927,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-19T05:12:07Z",
+      "pushed": "2026-12-20T05:08:57Z",
       "category": "security"
     },
     {
