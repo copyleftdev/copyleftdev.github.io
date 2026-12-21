@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20 06:25 UTC",
+  "generated": "2026-12-21 06:34 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 141,
+  "count": 157,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-20T06:14:59Z",
+      "pushed": "2026-12-21T06:21:53Z",
       "category": "devtools"
     },
     {
@@ -1096,6 +1096,18 @@
       "category": "security"
     },
     {
+      "name": "bitspark",
+      "url": "https://github.com/copyleftdev/bitspark",
+      "description": "Experimental bounded Rust market-data ingestion, exact candles, recovery, and REST/WebSocket snapshots",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T20:31:44Z",
+      "pushed": "2026-12-20T20:31:59Z",
+      "category": "systems"
+    },
+    {
       "name": "bruno",
       "url": "https://github.com/copyleftdev/bruno",
       "description": "Zero-trust proxy network \u2014 nodes prove hardware identity via TPM 2.0 remote attestation before receiving ephemeral mTLS certificates. Written in Rust.",
@@ -1326,7 +1338,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-20T04:21:43Z",
+      "pushed": "2026-12-21T04:23:58Z",
       "category": "ai"
     },
     {
@@ -1775,6 +1787,253 @@
       "category": "ai"
     },
     {
+      "name": "hunch",
+      "url": "https://github.com/copyleftdev/hunch",
+      "description": "Open specification for reproducible AI decisions. Share Jev playbooks and replay deterministic policies over recorded judgments without repeating inference. Experimental Draft 0.2.",
+      "language": "HTML",
+      "topics": [
+        "ai-decision-making",
+        "ai-evaluation",
+        "ai-governance",
+        "ai-workflows",
+        "artificial-intelligence",
+        "decision-engine",
+        "decision-replay",
+        "decision-tables",
+        "deterministic-replay",
+        "human-in-the-loop",
+        "hunch",
+        "interoperability",
+        "jev",
+        "json-schema",
+        "open-standard",
+        "playbooks",
+        "policy-as-code",
+        "reproducibility",
+        "specification"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T07:41:41Z",
+      "pushed": "2026-12-20T23:32:29Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-api-triage",
+      "url": "https://github.com/copyleftdev/hunch-api-triage",
+      "description": "API security triage for documented security reports",
+      "language": null,
+      "topics": [
+        "hunch-playbook",
+        "hunch-security"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T00:20:08Z",
+      "pushed": "2026-12-21T00:20:13Z",
+      "category": "security"
+    },
+    {
+      "name": "hunch-caption-gap",
+      "url": "https://github.com/copyleftdev/hunch-caption-gap",
+      "description": "Replay synthetic judgments about missing dialogue in captions and subtitles.",
+      "language": null,
+      "topics": [
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T21:17:56Z",
+      "pushed": "2026-12-20T21:53:46Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-catalog-match",
+      "url": "https://github.com/copyleftdev/hunch-catalog-match",
+      "description": "Hunch playbook for shortlisting duplicate products while checking variant conflicts.",
+      "language": null,
+      "topics": [
+        "decision-replay",
+        "hunch",
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T18:48:20Z",
+      "pushed": "2026-12-20T18:48:24Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-claim-check",
+      "url": "https://github.com/copyleftdev/hunch-claim-check",
+      "description": "Hunch playbook for checking an editorial claim against a supplied passage.",
+      "language": null,
+      "topics": [
+        "decision-replay",
+        "hunch",
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T18:48:29Z",
+      "pushed": "2026-12-20T18:48:34Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-cli",
+      "url": "https://github.com/copyleftdev/hunch-cli",
+      "description": "Build, install and replay Hunch playbooks from author-owned GitHub repositories.",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "decision-replay",
+        "hunch",
+        "python"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T17:36:21Z",
+      "pushed": "2026-12-21T05:52:56Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-doc-drift",
+      "url": "https://github.com/copyleftdev/hunch-doc-drift",
+      "description": "Hunch example: compare a documented command with CLI help using synthetic judgments.",
+      "language": null,
+      "topics": [
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T19:48:40Z",
+      "pushed": "2026-12-20T20:41:08Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-finding-dedupe",
+      "url": "https://github.com/copyleftdev/hunch-finding-dedupe",
+      "description": "Duplicate findings review for documented security reports",
+      "language": null,
+      "topics": [
+        "hunch-playbook",
+        "hunch-security"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T00:20:36Z",
+      "pushed": "2026-12-21T00:20:41Z",
+      "category": "security"
+    },
+    {
+      "name": "hunch-issue-intake",
+      "url": "https://github.com/copyleftdev/hunch-issue-intake",
+      "description": "Hunch playbook for checking whether a bug report has reproducible steps.",
+      "language": null,
+      "topics": [
+        "decision-replay",
+        "hunch",
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T18:48:11Z",
+      "pushed": "2026-12-20T18:48:15Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-llm-triage",
+      "url": "https://github.com/copyleftdev/hunch-llm-triage",
+      "description": "LLM security triage for documented security reports",
+      "language": null,
+      "topics": [
+        "hunch-playbook",
+        "hunch-security"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T00:20:18Z",
+      "pushed": "2026-12-21T00:20:22Z",
+      "category": "security"
+    },
+    {
+      "name": "hunch-owasp-triage",
+      "url": "https://github.com/copyleftdev/hunch-owasp-triage",
+      "description": "Triage existing web application security findings against OWASP Top 10 2025",
+      "language": "Python",
+      "topics": [
+        "hunch-playbook",
+        "hunch-security"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T00:19:58Z",
+      "pushed": "2026-12-21T00:20:03Z",
+      "category": "security"
+    },
+    {
+      "name": "hunch-registry",
+      "url": "https://github.com/copyleftdev/hunch-registry",
+      "description": "Discover tagged Hunch playbooks on GitHub and search a local metadata index.",
+      "language": "Python",
+      "topics": [
+        "discovery",
+        "hunch",
+        "package-registry",
+        "python"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T17:38:38Z",
+      "pushed": "2026-12-21T00:21:58Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-supply-governance",
+      "url": "https://github.com/copyleftdev/hunch-supply-governance",
+      "description": "Software supply chain governance for documented security reports",
+      "language": null,
+      "topics": [
+        "hunch-playbook",
+        "hunch-security"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T00:20:27Z",
+      "pushed": "2026-12-21T00:20:32Z",
+      "category": "security"
+    },
+    {
+      "name": "hunch-support-route",
+      "url": "https://github.com/copyleftdev/hunch-support-route",
+      "description": "A Hunch playbook for replaying support ticket review decisions from recorded confidence.",
+      "language": null,
+      "topics": [
+        "hunch-playbook"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T17:08:56Z",
+      "pushed": "2026-12-20T17:10:24Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-template",
+      "url": "https://github.com/copyleftdev/hunch-template",
+      "description": "Starter repository for publishing a Hunch playbook with declarative questions and decision rules.",
+      "language": null,
+      "topics": [
+        "decision-tables",
+        "hunch",
+        "template"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-20T17:36:32Z",
+      "pushed": "2026-12-20T21:53:40Z",
+      "category": "security"
+    },
+    {
       "name": "hypertiger",
       "url": "https://github.com/copyleftdev/hypertiger",
       "description": "Early alpha. A Hyperliquid kernel for Rust in TigerBeetle's style: no_std, no floats, deterministic simulation. Not ready for real money.",
@@ -2074,7 +2333,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-19T13:21:42Z",
+      "pushed": "2026-12-20T13:23:57Z",
       "category": "systems"
     },
     {
@@ -2824,7 +3083,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-20T02:24:45Z",
+      "pushed": "2026-12-20T11:32:18Z",
       "category": "ai"
     },
     {
@@ -2927,7 +3186,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-20T05:08:57Z",
+      "pushed": "2026-12-21T04:38:36Z",
       "category": "security"
     },
     {

@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 141
+- Original public repositories: 157
 - Followers: 250
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -53,6 +53,12 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [evidence-driven-development](https://github.com/copyleftdev/evidence-driven-development) [HTML]: A runnable evidence-driven development tutorial: falsifiable claims, SQLite retries, negative controls, and reproducible results.
 - [execution-evidence-lab](https://github.com/copyleftdev/execution-evidence-lab) [Python]: A native Linux backup lab with independent verification, eBPF probes, CPU sampling, packet captures, and a reproducible companion article.
 - [hawaii-influencer-house](https://github.com/copyleftdev/hawaii-influencer-house) [HTML]: Can a ten-bedroom creator house in Hawaii pay for itself? An exact-arithmetic feasibility model where no figure was produced by a language model. Powered by Bento.
+- [hunch-api-triage](https://github.com/copyleftdev/hunch-api-triage): API security triage for documented security reports
+- [hunch-finding-dedupe](https://github.com/copyleftdev/hunch-finding-dedupe): Duplicate findings review for documented security reports
+- [hunch-llm-triage](https://github.com/copyleftdev/hunch-llm-triage): LLM security triage for documented security reports
+- [hunch-owasp-triage](https://github.com/copyleftdev/hunch-owasp-triage) [Python]: Triage existing web application security findings against OWASP Top 10 2025
+- [hunch-supply-governance](https://github.com/copyleftdev/hunch-supply-governance): Software supply chain governance for documented security reports
+- [hunch-template](https://github.com/copyleftdev/hunch-template): Starter repository for publishing a Hunch playbook with declarative questions and decision rules.
 - [indicator-libs](https://github.com/copyleftdev/indicator-libs) [Go]: Go (Golang) library of popular technical analysis indicators. providing a range of momentum and trend-based tools that can be integrated into quantitative trading or analysis workflows.
 - [kalshi-honest-tools](https://github.com/copyleftdev/kalshi-honest-tools) [Python]: Honest, exact Kalshi tools: fee & breakeven calculator, settlement explainer, plain-English guide. No signals, no hype.
 - [kilo-data](https://github.com/copyleftdev/kilo-data) [Rust]: Open threat-intelligence and IP-reputation ETL for phishing and abuse screening, with BGP and Arrow/Parquet releases
@@ -90,6 +96,15 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [entropyx-survey](https://github.com/copyleftdev/entropyx-survey) [Rust]: A cartographic browser survey for entropyx: streaming scans over SSE, a printable plain-language brief, and the scoring kernel in WebAssembly.
 - [espnclock](https://github.com/copyleftdev/espnclock) [Rust]: Unofficial ESPN scoreboard CLI: pre/in/post game clock (NFL NBA MLB NHL UFC). Local SSE. No API key.
 - [gemma-4-challenge](https://github.com/copyleftdev/gemma-4-challenge) [Python]: Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence
+- [hunch](https://github.com/copyleftdev/hunch) [HTML]: Open specification for reproducible AI decisions. Share Jev playbooks and replay deterministic policies over recorded judgments without repeating inference. Experimental Draft 0.2.
+- [hunch-caption-gap](https://github.com/copyleftdev/hunch-caption-gap): Replay synthetic judgments about missing dialogue in captions and subtitles.
+- [hunch-catalog-match](https://github.com/copyleftdev/hunch-catalog-match): Hunch playbook for shortlisting duplicate products while checking variant conflicts.
+- [hunch-claim-check](https://github.com/copyleftdev/hunch-claim-check): Hunch playbook for checking an editorial claim against a supplied passage.
+- [hunch-cli](https://github.com/copyleftdev/hunch-cli) [Python]: Build, install and replay Hunch playbooks from author-owned GitHub repositories.
+- [hunch-doc-drift](https://github.com/copyleftdev/hunch-doc-drift): Hunch example: compare a documented command with CLI help using synthetic judgments.
+- [hunch-issue-intake](https://github.com/copyleftdev/hunch-issue-intake): Hunch playbook for checking whether a bug report has reproducible steps.
+- [hunch-registry](https://github.com/copyleftdev/hunch-registry) [Python]: Discover tagged Hunch playbooks on GitHub and search a local metadata index.
+- [hunch-support-route](https://github.com/copyleftdev/hunch-support-route): A Hunch playbook for replaying support ticket review decisions from recorded confidence.
 - [jevwright](https://github.com/copyleftdev/jevwright) [JavaScript]: Typed Jev decisions, native Playwright actions. Reusable browser automation with procedural and business UAT gyms.
 - [kalshi-kernel](https://github.com/copyleftdev/kalshi-kernel) [Go]: Unofficial safety-focused MCP kernel for Kalshi market workflows
 - [kaona](https://github.com/copyleftdev/kaona) [Rust]: Git history investigation CLI and MCP server. Trace a fix to a release and inspect the commits, files, and reviews behind the answer.
@@ -160,6 +175,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [lotto-vs-kalshi](https://github.com/copyleftdev/lotto-vs-kalshi): The $20 Question: exact-math essay on why spreading $20 across 0.1¢ prediction-market longshots beats the lottery (10.23x less loss per dollar)
 - [akamaiforms-site](https://github.com/copyleftdev/akamaiforms-site) [HTML]: 
 - [asm_ftw](https://github.com/copyleftdev/asm_ftw) [Assembly]: 
+- [bitspark](https://github.com/copyleftdev/bitspark) [Rust]: Experimental bounded Rust market-data ingestion, exact candles, recovery, and REST/WebSocket snapshots
 - [cascade-article](https://github.com/copyleftdev/cascade-article): 
 - [claimzen-site](https://github.com/copyleftdev/claimzen-site) [HTML]: ClaimZen — evidence-backed denial recovery. Marketing site.
 - [datamuta](https://github.com/copyleftdev/datamuta) [Rust]: Experimental Rust database migration runtime with recoverable execution and native data verification
@@ -194,4 +210,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-20 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-21 06:34 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

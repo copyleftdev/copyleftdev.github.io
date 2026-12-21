@@ -376,6 +376,13 @@
     },
     {
       "@type": "SoftwareSourceCode",
+      "name": "bitspark",
+      "codeRepository": "https://github.com/copyleftdev/bitspark",
+      "description": "Experimental bounded Rust market-data ingestion, exact candles, recovery, and REST/WebSocket snapshots",
+      "programmingLanguage": "Rust"
+    },
+    {
+      "@type": "SoftwareSourceCode",
       "name": "bruno",
       "codeRepository": "https://github.com/copyleftdev/bruno",
       "description": "Zero-trust proxy network \u2014 nodes prove hardware identity via TPM 2.0 remote attestation before receiving ephemeral mTLS certificates. Written in Rust.",
@@ -471,13 +478,6 @@
       "codeRepository": "https://github.com/copyleftdev/datamuta",
       "description": "Experimental Rust database migration runtime with recoverable execution and native data verification",
       "programmingLanguage": "Rust"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "deflect-rs",
-      "codeRepository": "https://github.com/copyleftdev/deflect-rs",
-      "description": "Composable, kernel-adjacent DDoS-mitigation primitives in Rust \u2014 rate limiting, SYN cookies, signatures, reflection/amplification defense, learned fingerprints, nftables enforcement, flow telemetry, and upstream RTBH.",
-      "programmingLanguage": "Rust"
     }
   ]
 }
@@ -537,7 +537,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     <ul class="meta">
       <li>Oahu, Hawaii, United States</li>
       <li>On GitHub since 2008</li>
-      <li>141 original public repositories</li>
+      <li>157 original public repositories</li>
       <li>250 followers</li>
       <li><a href="mailto:don@codetestcode.io">don@codetestcode.io</a></li>
     </ul>
@@ -556,7 +556,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
   <h2>Public work</h2>
   <p class="blurb">Generated from the GitHub API on every run, so this list cannot outlive the repositories it describes. Forks are excluded. Machine-readable: <a href="https://copyleftdev.github.io/repos.json">repos.json</a>, <a href="https://copyleftdev.github.io/llms.txt">llms.txt</a>.</p>
   <section id="security">
-    <h3>Security &amp; detection <span class="count">29</span></h3>
+    <h3>Security &amp; detection <span class="count">35</span></h3>
     <p class="blurb">Beacon detection, anomaly detection, scanners, fuzzers, supply-chain and network forensics.</p>
     <ul class="repos">
       <li>
@@ -635,6 +635,36 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <p>Can a ten-bedroom creator house in Hawaii pay for itself? An exact-arithmetic feasibility model where no figure was produced by a language model. Powered by Bento.</p>
       </li>
       <li>
+        <a href="https://github.com/copyleftdev/hunch-api-triage"><code>hunch-api-triage</code></a>
+        
+        <p>API security triage for documented security reports</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-finding-dedupe"><code>hunch-finding-dedupe</code></a>
+        
+        <p>Duplicate findings review for documented security reports</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-llm-triage"><code>hunch-llm-triage</code></a>
+        
+        <p>LLM security triage for documented security reports</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-owasp-triage"><code>hunch-owasp-triage</code></a>
+        <span class="lang">Python</span>
+        <p>Triage existing web application security findings against OWASP Top 10 2025</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-supply-governance"><code>hunch-supply-governance</code></a>
+        
+        <p>Software supply chain governance for documented security reports</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-template"><code>hunch-template</code></a>
+        
+        <p>Starter repository for publishing a Hunch playbook with declarative questions and decision rules.</p>
+      </li>
+      <li>
         <a href="https://github.com/copyleftdev/indicator-libs"><code>indicator-libs</code></a>
         <span class="lang">Go</span>
         <p> Go (Golang) library of popular technical analysis indicators. providing a range of momentum and trend-based tools that can be integrated into quantitative trading or analysis workflows.</p>
@@ -707,7 +737,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     </ul>
   </section>
   <section id="devtools">
-    <h3>Developer tools <span class="count">42</span></h3>
+    <h3>Developer tools <span class="count">51</span></h3>
     <p class="blurb">Single-binary utilities for the parts of the workflow that usually need a service.</p>
     <ul class="repos">
       <li>
@@ -809,6 +839,51 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <a href="https://github.com/copyleftdev/gemma-4-challenge"><code>gemma-4-challenge</code></a>
         <span class="lang">Python</span>
         <p>Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch"><code>hunch</code></a>
+        <span class="lang">HTML</span>
+        <p>Open specification for reproducible AI decisions. Share Jev playbooks and replay deterministic policies over recorded judgments without repeating inference. Experimental Draft 0.2.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-caption-gap"><code>hunch-caption-gap</code></a>
+        
+        <p>Replay synthetic judgments about missing dialogue in captions and subtitles.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-catalog-match"><code>hunch-catalog-match</code></a>
+        
+        <p>Hunch playbook for shortlisting duplicate products while checking variant conflicts.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-claim-check"><code>hunch-claim-check</code></a>
+        
+        <p>Hunch playbook for checking an editorial claim against a supplied passage.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-cli"><code>hunch-cli</code></a>
+        <span class="lang">Python</span>
+        <p>Build, install and replay Hunch playbooks from author-owned GitHub repositories.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-doc-drift"><code>hunch-doc-drift</code></a>
+        
+        <p>Hunch example: compare a documented command with CLI help using synthetic judgments.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-issue-intake"><code>hunch-issue-intake</code></a>
+        
+        <p>Hunch playbook for checking whether a bug report has reproducible steps.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-registry"><code>hunch-registry</code></a>
+        <span class="lang">Python</span>
+        <p>Discover tagged Hunch playbooks on GitHub and search a local metadata index.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/hunch-support-route"><code>hunch-support-route</code></a>
+        
+        <p>A Hunch playbook for replaying support ticket review decisions from recorded confidence.</p>
       </li>
       <li>
         <a href="https://github.com/copyleftdev/jevwright"><code>jevwright</code></a>
@@ -1099,7 +1174,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     </ul>
   </section>
   <section id="systems">
-    <h3>Systems &amp; protocol <span class="count">31</span></h3>
+    <h3>Systems &amp; protocol <span class="count">32</span></h3>
     <p class="blurb">Protocol implementations, runtimes, and load-bearing primitives.</p>
     <ul class="repos">
       <li>
@@ -1141,6 +1216,11 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <a href="https://github.com/copyleftdev/asm_ftw"><code>asm_ftw</code></a>
         <span class="lang">Assembly</span>
         <p></p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/bitspark"><code>bitspark</code></a>
+        <span class="lang">Rust</span>
+        <p>Experimental bounded Rust market-data ingestion, exact candles, recovery, and REST/WebSocket snapshots</p>
       </li>
       <li>
         <a href="https://github.com/copyleftdev/cascade-article"><code>cascade-article</code></a>
@@ -1293,14 +1373,14 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
 
   <h2>Recently pushed</h2>
   <ul class="plain">
-      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-12-20T06:14:59Z">2026-12-20</time></li>
-      <li><a href="https://github.com/copyleftdev/kilo-data"><code>kilo-data</code></a> <time datetime="2026-12-20T05:42:10Z">2026-12-20</time></li>
-      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-12-20T05:08:57Z">2026-12-20</time></li>
-      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-12-20T04:21:43Z">2026-12-20</time></li>
-      <li><a href="https://github.com/copyleftdev/veil-sdk"><code>veil-sdk</code></a> <time datetime="2026-12-20T02:24:45Z">2026-12-20</time></li>
-      <li><a href="https://github.com/copyleftdev/market-data-rangefinder"><code>market-data-rangefinder</code></a> <time datetime="2026-12-19T13:21:42Z">2026-12-19</time></li>
-      <li><a href="https://github.com/copyleftdev/gavel"><code>gavel</code></a> <time datetime="2026-12-19T05:43:28Z">2026-12-19</time></li>
-      <li><a href="https://github.com/copyleftdev/kaona"><code>kaona</code></a> <time datetime="2026-12-19T01:37:56Z">2026-12-19</time></li>
+      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-12-21T06:21:53Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/hunch-cli"><code>hunch-cli</code></a> <time datetime="2026-12-21T05:52:56Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-12-21T04:38:36Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-12-21T04:23:58Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/hunch-registry"><code>hunch-registry</code></a> <time datetime="2026-12-21T00:21:58Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/hunch-finding-dedupe"><code>hunch-finding-dedupe</code></a> <time datetime="2026-12-21T00:20:41Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/hunch-supply-governance"><code>hunch-supply-governance</code></a> <time datetime="2026-12-21T00:20:32Z">2026-12-21</time></li>
+      <li><a href="https://github.com/copyleftdev/hunch-llm-triage"><code>hunch-llm-triage</code></a> <time datetime="2026-12-21T00:20:22Z">2026-12-21</time></li>
   </ul>
 
   <h2>Elsewhere</h2>
@@ -1315,7 +1395,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
   </ul>
 
   <footer>
-    <p>Last generated 2026-12-20 06:25 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
+    <p>Last generated 2026-12-21 06:34 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
     <p>This page is self-published and describes its author. Every claim about a repository links to that repository; treat the rest as self-description.</p>
   </footer>
 </main>
