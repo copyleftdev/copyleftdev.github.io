@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21 06:34 UTC",
+  "generated": "2026-12-22 06:27 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 157,
+  "count": 159,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -419,7 +419,7 @@
       "stars": 2,
       "archived": false,
       "created": "2026-08-05T04:44:29Z",
-      "pushed": "2026-12-07T14:35:02Z",
+      "pushed": "2026-12-21T14:35:06Z",
       "category": "systems"
     },
     {
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-21T06:21:53Z",
+      "pushed": "2026-12-22T06:17:20Z",
       "category": "devtools"
     },
     {
@@ -1338,7 +1338,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-21T04:23:58Z",
+      "pushed": "2026-12-22T04:22:28Z",
       "category": "ai"
     },
     {
@@ -1789,7 +1789,7 @@
     {
       "name": "hunch",
       "url": "https://github.com/copyleftdev/hunch",
-      "description": "Open specification for reproducible AI decisions. Share Jev playbooks and replay deterministic policies over recorded judgments without repeating inference. Experimental Draft 0.2.",
+      "description": "Discover, share and reuse AI decision playbooks. An open, language-independent specification and package ecosystem for Jev playbooks, portable decision policies and reproducible replay.",
       "language": "HTML",
       "topics": [
         "ai-decision-making",
@@ -1815,7 +1815,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-20T07:41:41Z",
-      "pushed": "2026-12-20T23:32:29Z",
+      "pushed": "2026-12-21T08:46:14Z",
       "category": "devtools"
     },
     {
@@ -1893,7 +1893,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-20T17:36:21Z",
-      "pushed": "2026-12-21T05:52:56Z",
+      "pushed": "2026-12-21T16:29:45Z",
       "category": "devtools"
     },
     {
@@ -1986,6 +1986,18 @@
       "archived": false,
       "created": "2026-12-20T17:38:38Z",
       "pushed": "2026-12-21T00:21:58Z",
+      "category": "devtools"
+    },
+    {
+      "name": "hunch-rs",
+      "url": "https://github.com/copyleftdev/hunch-rs",
+      "description": "Native Rust CLI and library for Hunch decision playbooks. Replay recorded judgments and preview policy changes offline.",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T18:07:53Z",
+      "pushed": "2026-12-21T18:07:59Z",
       "category": "devtools"
     },
     {
@@ -2107,6 +2119,18 @@
       "category": "systems"
     },
     {
+      "name": "jev-decision-lab",
+      "url": "https://github.com/copyleftdev/jev-decision-lab",
+      "description": "Replay Jev decisions offline and measure which cases change when you move a confidence cutoff.",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-21T07:03:51Z",
+      "pushed": "2026-12-21T07:03:56Z",
+      "category": "devtools"
+    },
+    {
       "name": "jevwright",
       "url": "https://github.com/copyleftdev/jevwright",
       "description": "Typed Jev decisions, native Playwright actions. Reusable browser automation with procedural and business UAT gyms.",
@@ -2201,7 +2225,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-20T05:42:10Z",
+      "pushed": "2026-12-22T05:42:25Z",
       "category": "security"
     },
     {
@@ -2285,7 +2309,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-14T01:26:31Z",
-      "pushed": "2026-12-17T01:01:08Z",
+      "pushed": "2026-12-21T21:16:49Z",
       "category": "devtools"
     },
     {
@@ -2333,7 +2357,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-20T13:23:57Z",
+      "pushed": "2026-12-21T13:22:01Z",
       "category": "systems"
     },
     {
@@ -2637,7 +2661,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-04-05T01:38:07Z",
-      "pushed": "2026-10-23T04:43:53Z",
+      "pushed": "2026-12-22T05:53:19Z",
       "category": "security"
     },
     {
@@ -3083,7 +3107,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-20T11:32:18Z",
+      "pushed": "2026-12-21T17:29:41Z",
       "category": "ai"
     },
     {
@@ -3186,7 +3210,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-21T04:38:36Z",
+      "pushed": "2026-12-22T04:45:07Z",
       "category": "security"
     },
     {

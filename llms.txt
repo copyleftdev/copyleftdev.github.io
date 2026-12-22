@@ -9,8 +9,8 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 157
-- Followers: 250
+- Original public repositories: 159
+- Followers: 249
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
 
@@ -96,7 +96,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [entropyx-survey](https://github.com/copyleftdev/entropyx-survey) [Rust]: A cartographic browser survey for entropyx: streaming scans over SSE, a printable plain-language brief, and the scoring kernel in WebAssembly.
 - [espnclock](https://github.com/copyleftdev/espnclock) [Rust]: Unofficial ESPN scoreboard CLI: pre/in/post game clock (NFL NBA MLB NHL UFC). Local SSE. No API key.
 - [gemma-4-challenge](https://github.com/copyleftdev/gemma-4-challenge) [Python]: Care Compass: Gemma 4 healthcare navigation demo with Aion signed-policy decision evidence
-- [hunch](https://github.com/copyleftdev/hunch) [HTML]: Open specification for reproducible AI decisions. Share Jev playbooks and replay deterministic policies over recorded judgments without repeating inference. Experimental Draft 0.2.
+- [hunch](https://github.com/copyleftdev/hunch) [HTML]: Discover, share and reuse AI decision playbooks. An open, language-independent specification and package ecosystem for Jev playbooks, portable decision policies and reproducible replay.
 - [hunch-caption-gap](https://github.com/copyleftdev/hunch-caption-gap): Replay synthetic judgments about missing dialogue in captions and subtitles.
 - [hunch-catalog-match](https://github.com/copyleftdev/hunch-catalog-match): Hunch playbook for shortlisting duplicate products while checking variant conflicts.
 - [hunch-claim-check](https://github.com/copyleftdev/hunch-claim-check): Hunch playbook for checking an editorial claim against a supplied passage.
@@ -104,7 +104,9 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [hunch-doc-drift](https://github.com/copyleftdev/hunch-doc-drift): Hunch example: compare a documented command with CLI help using synthetic judgments.
 - [hunch-issue-intake](https://github.com/copyleftdev/hunch-issue-intake): Hunch playbook for checking whether a bug report has reproducible steps.
 - [hunch-registry](https://github.com/copyleftdev/hunch-registry) [Python]: Discover tagged Hunch playbooks on GitHub and search a local metadata index.
+- [hunch-rs](https://github.com/copyleftdev/hunch-rs) [Rust]: Native Rust CLI and library for Hunch decision playbooks. Replay recorded judgments and preview policy changes offline.
 - [hunch-support-route](https://github.com/copyleftdev/hunch-support-route): A Hunch playbook for replaying support ticket review decisions from recorded confidence.
+- [jev-decision-lab](https://github.com/copyleftdev/jev-decision-lab) [Python]: Replay Jev decisions offline and measure which cases change when you move a confidence cutoff.
 - [jevwright](https://github.com/copyleftdev/jevwright) [JavaScript]: Typed Jev decisions, native Playwright actions. Reusable browser automation with procedural and business UAT gyms.
 - [kalshi-kernel](https://github.com/copyleftdev/kalshi-kernel) [Go]: Unofficial safety-focused MCP kernel for Kalshi market workflows
 - [kaona](https://github.com/copyleftdev/kaona) [Rust]: Git history investigation CLI and MCP server. Trace a fix to a release and inspect the commits, files, and reviews behind the answer.
@@ -210,4 +212,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-21 06:34 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-22 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
