@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 06:27 UTC",
+  "generated": "2026-12-23 06:27 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 159,
+  "count": 160,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -144,6 +144,39 @@
       "category": "ai"
     },
     {
+      "name": "palimpsest",
+      "url": "https://github.com/copyleftdev/palimpsest",
+      "description": "Deterministic crawl kernel in Rust \u2014 same seed, identical crawl, identical replay. BoringSSL TLS impersonation (JA3/JA4), 17-patch CDP stealth mode, BLAKE3 content-addressed storage, WARC++ format, distributed crawling, RAG extraction. 288 tests, 15 crates, 10K pages proven.",
+      "language": "Rust",
+      "topics": [
+        "ai-native",
+        "blake3",
+        "browser-automation",
+        "cdp",
+        "claude-code",
+        "content-addressable",
+        "crawl",
+        "crawl-kernel",
+        "deterministic",
+        "deterministic-simulation",
+        "digital-preservation",
+        "headless-chrome",
+        "replay",
+        "rust",
+        "simulation-testing",
+        "warc",
+        "web-archive",
+        "web-archiving",
+        "web-crawler",
+        "web-scraping"
+      ],
+      "stars": 4,
+      "archived": false,
+      "created": "2026-04-12T02:02:33Z",
+      "pushed": "2026-07-19T19:11:51Z",
+      "category": "security"
+    },
+    {
       "name": "smesh-rust",
       "url": "https://github.com/copyleftdev/smesh-rust",
       "description": "Consensus without a center: a Rust protocol where agents coordinate through signals that diffuse, decay and get reinforced. A2A v1.0 gateway, QUIC P2P mesh, plain-language agent routing, and a read-only prediction-market research mesh.",
@@ -238,39 +271,6 @@
       "archived": false,
       "created": "2026-05-30T19:22:07Z",
       "pushed": "2026-07-19T19:11:32Z",
-      "category": "security"
-    },
-    {
-      "name": "palimpsest",
-      "url": "https://github.com/copyleftdev/palimpsest",
-      "description": "Deterministic crawl kernel in Rust \u2014 same seed, identical crawl, identical replay. BoringSSL TLS impersonation (JA3/JA4), 17-patch CDP stealth mode, BLAKE3 content-addressed storage, WARC++ format, distributed crawling, RAG extraction. 288 tests, 15 crates, 10K pages proven.",
-      "language": "Rust",
-      "topics": [
-        "ai-native",
-        "blake3",
-        "browser-automation",
-        "cdp",
-        "claude-code",
-        "content-addressable",
-        "crawl",
-        "crawl-kernel",
-        "deterministic",
-        "deterministic-simulation",
-        "digital-preservation",
-        "headless-chrome",
-        "replay",
-        "rust",
-        "simulation-testing",
-        "warc",
-        "web-archive",
-        "web-archiving",
-        "web-crawler",
-        "web-scraping"
-      ],
-      "stars": 3,
-      "archived": false,
-      "created": "2026-04-12T02:02:33Z",
-      "pushed": "2026-07-19T19:11:51Z",
       "category": "security"
     },
     {
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-22T06:17:20Z",
+      "pushed": "2026-12-23T06:16:53Z",
       "category": "devtools"
     },
     {
@@ -1338,7 +1338,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-22T04:22:28Z",
+      "pushed": "2026-12-23T04:23:25Z",
       "category": "ai"
     },
     {
@@ -1488,6 +1488,18 @@
       "created": "2026-09-18T19:04:38Z",
       "pushed": "2026-09-18T19:52:11Z",
       "category": "systems"
+    },
+    {
+      "name": "entropy-club",
+      "url": "https://github.com/copyleftdev/entropy-club",
+      "description": "A reproducible DOM gym for browser agents: seeded storefronts, layout mutations and local scoring.",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-23T00:43:43Z",
+      "pushed": "2026-12-23T01:32:28Z",
+      "category": "security"
     },
     {
       "name": "entropyx",
@@ -2225,7 +2237,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-22T05:42:25Z",
+      "pushed": "2026-12-23T05:40:56Z",
       "category": "security"
     },
     {
@@ -2357,7 +2369,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-21T13:22:01Z",
+      "pushed": "2026-12-22T13:22:42Z",
       "category": "systems"
     },
     {
@@ -3210,7 +3222,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-22T04:45:07Z",
+      "pushed": "2026-12-23T05:10:39Z",
       "category": "security"
     },
     {
