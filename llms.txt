@@ -9,8 +9,8 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 160
-- Followers: 247
+- Original public repositories: 162
+- Followers: 248
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
 
@@ -50,6 +50,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [claude-rust-todo-tutorial](https://github.com/copyleftdev/claude-rust-todo-tutorial) [Shell]: Production-grade Claude Code artifacts (hooks, agents, commands, gates, sweeps, drifts) wrapped around an axum + sqlx + sqlite todo API. Tutorial.
 - [darkstar](https://github.com/copyleftdev/darkstar) [Zig]: Backend-less internet health and flux monitoring tool (Zig)
 - [dev-to-comment-hustle](https://github.com/copyleftdev/dev-to-comment-hustle) [Shell]: Evidence file: a DEV comment-spam campaign traced to a legitimate SaaS affiliate link. Not malware — the economics are the vulnerability. 15 raw captures, 6 diagrams, reproduce script.
+- [emberfield-studio](https://github.com/copyleftdev/emberfield-studio) [Rust]: Emberfield: a desktop workbench for Google Cloud Firestore. Rust, Tauri, Leptos.
 - [entropy-club](https://github.com/copyleftdev/entropy-club) [Python]: A reproducible DOM gym for browser agents: seeded storefronts, layout mutations and local scoring.
 - [evidence-driven-development](https://github.com/copyleftdev/evidence-driven-development) [HTML]: A runnable evidence-driven development tutorial: falsifiable claims, SQLite retries, negative controls, and reproducible results.
 - [execution-evidence-lab](https://github.com/copyleftdev/execution-evidence-lab) [Python]: A native Linux backup lab with independent verification, eBPF probes, CPU sampling, packet captures, and a reproducible companion article.
@@ -87,6 +88,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [jevlin](https://github.com/copyleftdev/jevlin) [Zig]: Zig SDK for TypeSafe AI's Jev decision API. Typed classification, scoring and yes/no probabilities with bounded buffers, retries and deadlines.
 - [leet-index](https://github.com/copyleftdev/leet-index) [JavaScript]: Activity-aware rankings for US-based GitHub developers, with transparent scoring and exportable public data.
 - [whatthediff](https://github.com/copyleftdev/whatthediff) [Zig]: What actually matters across N files: consensus, drift, outliers and variant families — for configs, JSON, YAML, XML, PDF, even executables (SSDeep-class fuzzy analysis). Deterministic, evidence-backed, zero-dependency Zig.
+- [alhazen-spec](https://github.com/copyleftdev/alhazen-spec) [TLA]: ALHAZEN is a quality engineering specification for tracing test evidence, replaying failures and checking whether a passing result still applies to the build you’re about to ship.
 - [art-of-context-and-intent](https://github.com/copyleftdev/art-of-context-and-intent) [HTML]: Why prompts are just the surface. Depth comes from the system you build. — Don Johnson
 - [canary-article](https://github.com/copyleftdev/canary-article) [Python]: A reproducible experiment on instruction canaries in AI coding agents. 30-attempt main study with honest null result.
 - [chathound](https://github.com/copyleftdev/chathound) [Rust]: Polite, exhaustive tap of Kalshi live-market chat: AIMD adaptive polling that hears the whole venue without overwhelming it. Position-annotated NDJSON stream.
@@ -213,4 +215,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-23 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-24 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
