@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 162
+- Original public repositories: 166
 - Followers: 250
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -115,6 +115,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [kaona](https://github.com/copyleftdev/kaona) [Rust]: Git history investigation CLI and MCP server. Trace a fix to a release and inspect the commits, files, and reviews behind the answer.
 - [leet-a2a](https://github.com/copyleftdev/leet-a2a) [HTML]: ProjectDiscovery tool orchestration in Rust. Trace Subfinder and httpx observations through A2A specialist handoffs into a JSON-LD evidence graph.
 - [linux-archaeology-lab](https://github.com/copyleftdev/linux-archaeology-lab) [Shell]: Hands-on exercises for forgotten Linux pipe & stream commands — sample data, real exercises, Claude Code skill included.
+- [omarchy-neon-rain-theme](https://github.com/copyleftdev/omarchy-neon-rain-theme): A dark cyberpunk Omarchy theme: hot pink and electric cyan, with rain falling over a neon city
 - [overpunch-rx](https://github.com/copyleftdev/overpunch-rx) [Rust]: Fast, allocation-free Rust library for signed overpunch and zoned decimal encoding/decoding. ASCII/EBCDIC, exact decimals, fixed-width COBOL/mainframe records, and no_std.
 - [oxide-ci](https://github.com/copyleftdev/oxide-ci) [Rust]: A modern, extensible, high-performance CI/CD engine written in Rust.
 - [pegrep](https://github.com/copyleftdev/pegrep) [Rust]: Text and structural search with readable PEG patterns, typed captures, and JSON output.
@@ -195,8 +196,11 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [invariantd-site](https://github.com/copyleftdev/invariantd-site) [HTML]: Marketing site for invariantd.com — video-first landing
 - [jane-got-skills](https://github.com/copyleftdev/jane-got-skills) [Python]: Jane Street personas and practice skills for Claude Code, grounded in public sources and gated by verbatim-quote, speaker-attribution and compiled-snippet checks. Not affiliated with Jane Street.
 - [market-data-rangefinder](https://github.com/copyleftdev/market-data-rangefinder) [HTML]: Set a monthly budget, get the freshest real-time market-data stack that fits. Exact prices via bento-calc, solver gated against MILP.
+- [omarchy-last-light-theme](https://github.com/copyleftdev/omarchy-last-light-theme): A dark Omarchy theme: lantern amber and aurora teal, with an animated treehouse wallpaper
+- [omarchy-the-tide-of-stars-theme](https://github.com/copyleftdev/omarchy-the-tide-of-stars-theme): A dark Omarchy theme: starlight blue and moon gold on deep indigo, with an animated galaxy wallpaper
 - [paint-planet](https://github.com/copyleftdev/paint-planet) [HTML]: Bright co-op colour game for little kids: paint the planet, wake the creatures. One HTML file, tablet + multi-touch.
 - [pipeflow](https://github.com/copyleftdev/pipeflow) [Python]: 
+- [rattle-libraries](https://github.com/copyleftdev/rattle-libraries) [Python]: Verified Rattle libraries for deferred cleanup and typed error handling. Includes AnTT contracts, tests, and benchmarks.
 - [rime](https://github.com/copyleftdev/rime) [Rust]: Lock-free delta-xDS control plane for Envoy. Incremental updates, zero-copy fan-out, content-addressed versioning — the performant Rust alternative to go-control-plane.
 - [seuil-bench](https://github.com/copyleftdev/seuil-bench) [HTML]: Seuil Proof of Rigor — WASM benchmark visualization
 - [Space-Shooter-Pro](https://github.com/copyleftdev/Space-Shooter-Pro): Unity Simple 3D Shooter
@@ -215,4 +219,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-26 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-27 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

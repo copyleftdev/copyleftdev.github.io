@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-26 06:25 UTC",
+  "generated": "2026-12-27 06:25 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 162,
+  "count": 166,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-26T06:15:22Z",
+      "pushed": "2026-12-27T06:15:31Z",
       "category": "devtools"
     },
     {
@@ -1365,7 +1365,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-26T04:22:16Z",
+      "pushed": "2026-12-27T04:23:06Z",
       "category": "ai"
     },
     {
@@ -2420,7 +2420,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-25T13:21:59Z",
+      "pushed": "2026-12-26T13:22:06Z",
       "category": "systems"
     },
     {
@@ -2465,6 +2465,63 @@
       "created": "2026-03-31T14:57:25Z",
       "pushed": "2026-07-19T23:39:48Z",
       "category": "ai"
+    },
+    {
+      "name": "omarchy-last-light-theme",
+      "url": "https://github.com/copyleftdev/omarchy-last-light-theme",
+      "description": "A dark Omarchy theme: lantern amber and aurora teal, with an animated treehouse wallpaper",
+      "language": null,
+      "topics": [
+        "animated",
+        "dark",
+        "fantasy",
+        "omarchy",
+        "omarchy-theme",
+        "warm"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-27T02:44:07Z",
+      "pushed": "2026-12-27T02:44:17Z",
+      "category": "systems"
+    },
+    {
+      "name": "omarchy-neon-rain-theme",
+      "url": "https://github.com/copyleftdev/omarchy-neon-rain-theme",
+      "description": "A dark cyberpunk Omarchy theme: hot pink and electric cyan, with rain falling over a neon city",
+      "language": null,
+      "topics": [
+        "animated",
+        "cyberpunk",
+        "dark",
+        "neon",
+        "omarchy",
+        "omarchy-theme"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-27T03:03:05Z",
+      "pushed": "2026-12-27T03:03:12Z",
+      "category": "devtools"
+    },
+    {
+      "name": "omarchy-the-tide-of-stars-theme",
+      "url": "https://github.com/copyleftdev/omarchy-the-tide-of-stars-theme",
+      "description": "A dark Omarchy theme: starlight blue and moon gold on deep indigo, with an animated galaxy wallpaper",
+      "language": null,
+      "topics": [
+        "animated",
+        "dark",
+        "fantasy",
+        "omarchy",
+        "omarchy-theme",
+        "space"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-27T02:53:22Z",
+      "pushed": "2026-12-27T02:53:32Z",
+      "category": "systems"
     },
     {
       "name": "overpunch-rx",
@@ -2635,6 +2692,31 @@
       "created": "2026-03-12T08:44:12Z",
       "pushed": "2026-03-12T15:32:39Z",
       "category": "devtools"
+    },
+    {
+      "name": "rattle-libraries",
+      "url": "https://github.com/copyleftdev/rattle-libraries",
+      "description": "Verified Rattle libraries for deferred cleanup and typed error handling. Includes AnTT contracts, tests, and benchmarks.",
+      "language": "Python",
+      "topics": [
+        "antt",
+        "anyhow",
+        "error-handling",
+        "formal-verification",
+        "macros",
+        "maraca",
+        "raii",
+        "rattle",
+        "scopeguard",
+        "thiserror",
+        "toml",
+        "toml-edit"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-27T00:46:49Z",
+      "pushed": "2026-12-27T01:42:54Z",
+      "category": "systems"
     },
     {
       "name": "rime",
@@ -3273,7 +3355,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-26T04:43:14Z",
+      "pushed": "2026-12-27T05:01:50Z",
       "category": "security"
     },
     {
