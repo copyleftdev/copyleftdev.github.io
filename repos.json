@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 06:35 UTC",
+  "generated": "2026-12-29 06:27 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 166,
+  "count": 169,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-28T06:22:26Z",
+      "pushed": "2026-12-29T06:17:01Z",
       "category": "devtools"
     },
     {
@@ -1135,6 +1135,18 @@
       "category": "systems"
     },
     {
+      "name": "blow-its-mind",
+      "url": "https://github.com/copyleftdev/blow-its-mind",
+      "description": "Before You Let Your Agent Cook, Blow Its Mind \u2014 TLA+ model checking, a double-refund simulation, and animated illustrations.",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-29T02:15:16Z",
+      "pushed": "2026-12-29T02:21:31Z",
+      "category": "ai"
+    },
+    {
       "name": "bruno",
       "url": "https://github.com/copyleftdev/bruno",
       "description": "Zero-trust proxy network \u2014 nodes prove hardware identity via TPM 2.0 remote attestation before receiving ephemeral mTLS certificates. Written in Rust.",
@@ -1365,7 +1377,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-28T04:26:04Z",
+      "pushed": "2026-12-29T04:32:08Z",
       "category": "ai"
     },
     {
@@ -2288,7 +2300,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-28T05:42:09Z",
+      "pushed": "2026-12-29T05:46:18Z",
       "category": "security"
     },
     {
@@ -2420,7 +2432,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-27T13:22:08Z",
+      "pushed": "2026-12-28T13:23:47Z",
       "category": "systems"
     },
     {
@@ -2752,6 +2764,18 @@
       "category": "devtools"
     },
     {
+      "name": "s33dl3",
+      "url": "https://github.com/copyleftdev/s33dl3",
+      "description": "Seed + needle: one seed grows one website with one goal hidden in it, to test engines that have never seen it",
+      "language": "Rust",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-28T20:14:51Z",
+      "pushed": "2026-12-28T20:20:56Z",
+      "category": "systems"
+    },
+    {
       "name": "seiche",
       "url": "https://github.com/copyleftdev/seiche",
       "description": "Height-ordered incremental computation DAG, cutoff propagation, O(1) incremental folds, idempotent delta algebra, sequence-gap book reconstruction, and VOPR simulation testing for prediction-market orderbooks.",
@@ -2827,6 +2851,39 @@
       "archived": false,
       "created": "2026-09-29T12:42:08Z",
       "pushed": "2026-09-29T12:45:10Z",
+      "category": "devtools"
+    },
+    {
+      "name": "sigma-mono",
+      "url": "https://github.com/copyleftdev/sigma-mono",
+      "description": "A monospaced coding font with a verifiable signature in its curves. Ten styles, 25 programming ligatures, and an interactive glyph studio.",
+      "language": "Python",
+      "topics": [
+        "coding-font",
+        "developer-tools",
+        "digital-signatures",
+        "ed25519",
+        "font",
+        "fonttools",
+        "ligatures",
+        "monospace",
+        "monospaced-font",
+        "opentype",
+        "programming-font",
+        "provenance",
+        "python",
+        "steganography",
+        "terminal",
+        "truetype",
+        "typeface",
+        "typography",
+        "watermarking",
+        "woff2"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-28T18:48:26Z",
+      "pushed": "2026-12-28T19:02:55Z",
       "category": "devtools"
     },
     {
@@ -3355,7 +3412,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-28T04:48:17Z",
+      "pushed": "2026-12-29T05:23:45Z",
       "category": "security"
     },
     {

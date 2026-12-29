@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 166
+- Original public repositories: 169
 - Followers: 250
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -124,6 +124,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [r30rg](https://github.com/copyleftdev/r30rg) [Rust]: Chaos & adversarial testing framework for Arbitrum rollup stacks — deterministic simulation + live Docker fault injection. Same seed = same chaos = reproducible bugs.
 - [ringwright](https://github.com/copyleftdev/ringwright) [Rust]: Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export CAD models you can keep working on.
 - [shard-router](https://github.com/copyleftdev/shard-router) [Makefile]: Deterministic-first shard router for the Kalshi exchange: verified shard resolution, exact integer fee schedules, async-safe prefunding, ledger reconciliation, VOPR-style DST. Rust, TigerStyle.
+- [sigma-mono](https://github.com/copyleftdev/sigma-mono) [Python]: A monospaced coding font with a verifiable signature in its curves. Ten styles, 25 programming ligatures, and an interactive glyph studio.
 - [simulated-annealing-article](https://github.com/copyleftdev/simulated-annealing-article) [Rust]: Stop Guessing: simulated annealing article with a reproducible Rust experiment, equal-budget baselines, raw results, and independent verification.
 - [superforecasting-skills-pack](https://github.com/copyleftdev/superforecasting-skills-pack) [Python]: Thirteen research-attributed forecasting skills for Claude — Brier scoring, calibration decomposition, logit pooling, Bayesian updating, reference classes, conditional trees. Every technique names its research and states its limits.
 - [tapehound](https://github.com/copyleftdev/tapehound) [Rust]: High-performance Kalshi venue scanner: liquid markets, whale fills, live SSE stream. Rust, SIMD hot path, TigerStyle discipline.
@@ -151,6 +152,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [smesh-crawler](https://github.com/copyleftdev/smesh-crawler) [Rust]: Agent-orchestrated web crawler for exact evidence and historical changepoints—with deterministic policy, robots compliance, and local MCP support.
 - [smesh-devteam](https://github.com/copyleftdev/smesh-devteam) [Rust]: An elite dev team as a signal mesh: LLMs propose, deterministic gates adjudicate, humans ratify
 - [allman](https://github.com/copyleftdev/allman) [Rust]: High-performance MCP agent mail server — lock-free message routing, NRT search, Git audit trail. Built in Rust.
+- [blow-its-mind](https://github.com/copyleftdev/blow-its-mind) [JavaScript]: Before You Let Your Agent Cook, Blow Its Mind — TLA+ model checking, a double-refund simulation, and animated illustrations.
 - [copyleftdev](https://github.com/copyleftdev/copyleftdev) [Python]: Systems-level software engineer building security tools, developer infrastructure, and AI-native systems in Rust, Go, and Zig. 560+ open source repositories.
 - [cowiki-rs](https://github.com/copyleftdev/cowiki-rs) [Rust]: Formally verified spreading activation primitives for the Co-Wiki architecture (Shomo, 2026). 7 Rust crates, 113 tests, 0 unsafe.
 - [devto-mcp](https://github.com/copyleftdev/devto-mcp) [Rust]: An MCP server for authorship on dev.to, with the platform's real rules built in — offline validation, rate-budget pacing, and a capability gate dev.to's unscoped API key cannot provide.
@@ -202,6 +204,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [pipeflow](https://github.com/copyleftdev/pipeflow) [Python]: 
 - [rattle-libraries](https://github.com/copyleftdev/rattle-libraries) [Python]: Verified Rattle libraries for deferred cleanup and typed error handling. Includes AnTT contracts, tests, and benchmarks.
 - [rime](https://github.com/copyleftdev/rime) [Rust]: Lock-free delta-xDS control plane for Envoy. Incremental updates, zero-copy fan-out, content-addressed versioning — the performant Rust alternative to go-control-plane.
+- [s33dl3](https://github.com/copyleftdev/s33dl3) [Rust]: Seed + needle: one seed grows one website with one goal hidden in it, to test engines that have never seen it
 - [seuil-bench](https://github.com/copyleftdev/seuil-bench) [HTML]: Seuil Proof of Rigor — WASM benchmark visualization
 - [Space-Shooter-Pro](https://github.com/copyleftdev/Space-Shooter-Pro): Unity Simple 3D Shooter
 - [the-last-honest-abstraction](https://github.com/copyleftdev/the-last-honest-abstraction): An essay about abstraction, engineering judgment, and why AI changes the burden of proof—not the need for engineering.
@@ -219,4 +222,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2026-12-27 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-29 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
