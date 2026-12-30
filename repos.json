@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29 06:27 UTC",
+  "generated": "2026-12-30 06:27 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -303,7 +303,7 @@
       "stars": 3,
       "archived": false,
       "created": "2026-04-08T04:13:47Z",
-      "pushed": "2026-07-30T20:14:17Z",
+      "pushed": "2026-12-30T04:23:54Z",
       "category": "devtools"
     },
     {
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-29T06:17:01Z",
+      "pushed": "2026-12-30T06:16:42Z",
       "category": "devtools"
     },
     {
@@ -1377,7 +1377,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-29T04:32:08Z",
+      "pushed": "2026-12-30T04:23:48Z",
       "category": "ai"
     },
     {
@@ -1549,7 +1549,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-23T13:27:38Z",
-      "pushed": "2026-12-24T07:18:32Z",
+      "pushed": "2026-12-30T02:30:06Z",
       "category": "security"
     },
     {
@@ -2432,7 +2432,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-28T13:23:47Z",
+      "pushed": "2026-12-29T13:22:36Z",
       "category": "systems"
     },
     {
@@ -3309,7 +3309,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-27T11:32:59Z",
+      "pushed": "2026-12-30T06:21:11Z",
       "category": "ai"
     },
     {
@@ -3412,7 +3412,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-29T05:23:45Z",
+      "pushed": "2026-12-30T05:08:48Z",
       "category": "security"
     },
     {
