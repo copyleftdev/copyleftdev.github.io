@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30 06:27 UTC",
+  "generated": "2026-12-31 06:28 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 169,
+  "count": 173,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-30T06:16:42Z",
+      "pushed": "2026-12-31T06:17:07Z",
       "category": "devtools"
     },
     {
@@ -1022,6 +1022,32 @@
       "category": "systems"
     },
     {
+      "name": "albumin",
+      "url": "https://github.com/copyleftdev/albumin",
+      "description": "A thin package registry for the Blood language that lives in a GitHub repository",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-30T20:51:57Z",
+      "pushed": "2026-12-30T22:48:59Z",
+      "category": "security"
+    },
+    {
+      "name": "albumin-hello",
+      "url": "https://github.com/copyleftdev/albumin-hello",
+      "description": "Test package for the Albumin registry",
+      "language": null,
+      "topics": [
+        "blood-albumin"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-30T20:39:51Z",
+      "pushed": "2026-12-30T20:59:56Z",
+      "category": "absurd"
+    },
+    {
       "name": "alhazen-spec",
       "url": "https://github.com/copyleftdev/alhazen-spec",
       "description": "ALHAZEN is a quality engineering specification for tracing test evidence, replaying failures and checking whether a passing result still applies to the build you\u2019re about to ship.",
@@ -1133,6 +1159,38 @@
       "created": "2026-12-20T20:31:44Z",
       "pushed": "2026-12-20T20:31:59Z",
       "category": "systems"
+    },
+    {
+      "name": "blood-a2a",
+      "url": "https://github.com/copyleftdev/blood-a2a",
+      "description": "The Agent2Agent (A2A) protocol 1.0 for Blood. No I/O, no permissions.",
+      "language": null,
+      "topics": [
+        "a2a",
+        "blood-albumin",
+        "blood-lang"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-30T22:38:17Z",
+      "pushed": "2026-12-30T22:39:13Z",
+      "category": "ai"
+    },
+    {
+      "name": "blood-a2a-http",
+      "url": "https://github.com/copyleftdev/blood-a2a-http",
+      "description": "Run and call Agent2Agent (A2A) agents over HTTP, in Blood.",
+      "language": "Python",
+      "topics": [
+        "a2a",
+        "blood-albumin",
+        "blood-lang"
+      ],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-30T22:39:29Z",
+      "pushed": "2026-12-30T22:40:52Z",
+      "category": "ai"
     },
     {
       "name": "blow-its-mind",
@@ -1377,7 +1435,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-30T04:23:48Z",
+      "pushed": "2026-12-31T04:23:51Z",
       "category": "ai"
     },
     {
@@ -1549,7 +1607,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-23T13:27:38Z",
-      "pushed": "2026-12-30T02:30:06Z",
+      "pushed": "2026-12-30T23:51:07Z",
       "category": "security"
     },
     {
@@ -1810,7 +1868,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-09T05:39:38Z",
-      "pushed": "2026-12-15T08:22:15Z",
+      "pushed": "2026-12-30T21:01:18Z",
       "category": "ai"
     },
     {
@@ -2432,7 +2490,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-29T13:22:36Z",
+      "pushed": "2026-12-30T13:22:54Z",
       "category": "systems"
     },
     {
@@ -3309,7 +3367,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-10T21:12:37Z",
-      "pushed": "2026-12-30T06:21:11Z",
+      "pushed": "2026-12-30T07:19:20Z",
       "category": "ai"
     },
     {
@@ -3412,7 +3470,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-30T05:08:48Z",
+      "pushed": "2026-12-31T05:10:07Z",
       "category": "security"
     },
     {

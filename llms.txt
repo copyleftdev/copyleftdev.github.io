@@ -9,8 +9,8 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 169
-- Followers: 250
+- Original public repositories: 173
+- Followers: 249
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
 
@@ -44,6 +44,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [floq](https://github.com/copyleftdev/floq) [Zig]: Detect C2 beacons in network traffic using Floquet spectral analysis from quantum chaos theory. Fast, 274KB Zig binary. Reads pcap, live capture, or OpenTelemetry JSONL.
 - [long-shadow](https://github.com/copyleftdev/long-shadow) [Python]: Operation Long Shadow · Forensic investigation of a four-cluster GitHub repo-laundering operation that buries fabricated commits in 2037 to bubble laundered repos to the top of every AI-built-code search.
 - [mini-shai-hulud-dragnet](https://github.com/copyleftdev/mini-shai-hulud-dragnet) [Shell]: Forensic dataset + live dashboard for the 2026-04-29 'A Mini Shai-Hulud has Appeared' npm supply-chain worm by TeamPCP. 1,117 dropbox repos, 22 compromised accounts, 47 IOCs across 14 kinds. Trojaned: @cap-js, mbt, @bitwarden/cli. C2 attribution to AS209101 IP Vendetta Inc. JSONL data · kinetic dashboard · CC-BY-4.0.
+- [albumin](https://github.com/copyleftdev/albumin) [JavaScript]: A thin package registry for the Blood language that lives in a GitHub repository
 - [bifrost-editorial](https://github.com/copyleftdev/bifrost-editorial) [Python]: 
 - [bitf](https://github.com/copyleftdev/bitf) [TypeScript]: Live crypto market observatory with a fluid correlation network, streaming telemetry, and historical replay.
 - [bruno](https://github.com/copyleftdev/bruno) [Rust]: Zero-trust proxy network — nodes prove hardware identity via TPM 2.0 remote attestation before receiving ephemeral mTLS certificates. Written in Rust.
@@ -152,6 +153,8 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [smesh-crawler](https://github.com/copyleftdev/smesh-crawler) [Rust]: Agent-orchestrated web crawler for exact evidence and historical changepoints—with deterministic policy, robots compliance, and local MCP support.
 - [smesh-devteam](https://github.com/copyleftdev/smesh-devteam) [Rust]: An elite dev team as a signal mesh: LLMs propose, deterministic gates adjudicate, humans ratify
 - [allman](https://github.com/copyleftdev/allman) [Rust]: High-performance MCP agent mail server — lock-free message routing, NRT search, Git audit trail. Built in Rust.
+- [blood-a2a](https://github.com/copyleftdev/blood-a2a): The Agent2Agent (A2A) protocol 1.0 for Blood. No I/O, no permissions.
+- [blood-a2a-http](https://github.com/copyleftdev/blood-a2a-http) [Python]: Run and call Agent2Agent (A2A) agents over HTTP, in Blood.
 - [blow-its-mind](https://github.com/copyleftdev/blow-its-mind) [JavaScript]: Before You Let Your Agent Cook, Blow Its Mind — TLA+ model checking, a double-refund simulation, and animated illustrations.
 - [copyleftdev](https://github.com/copyleftdev/copyleftdev) [Python]: Systems-level software engineer building security tools, developer infrastructure, and AI-native systems in Rust, Go, and Zig. 560+ open source repositories.
 - [cowiki-rs](https://github.com/copyleftdev/cowiki-rs) [Rust]: Formally verified spreading activation primitives for the Co-Wiki architecture (Shomo, 2026). 7 Rust crates, 113 tests, 0 unsafe.
@@ -217,9 +220,10 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [git-archaeology-lab](https://github.com/copyleftdev/git-archaeology-lab) [Shell]: Hands-on exercises for forgotten git commands — crafted history, real bugs, real bisect targets.
 - [OverHelloWorld](https://github.com/copyleftdev/OverHelloWorld) [Go]: A robust, over-engineered "Hello World" Go application demonstrating:  DDD, CQRS, and event sourcing Redis and file-backed event bus Plugin system (ASCII, TTS, LED, etc) Prometheus & OpenTelemetry observability Property-based and integration tests Automated test reporting and coverage
 - [tip-to-tip-efficiency](https://github.com/copyleftdev/tip-to-tip-efficiency) [Rust]: Mathematically serious Rust crate for a deeply unserious Silicon Valley tip-to-tip efficiency empire.
+- [albumin-hello](https://github.com/copyleftdev/albumin-hello): Test package for the Albumin registry
 - [dado](https://github.com/copyleftdev/dado) [Python]: Open-hardware modular enclosure for Raspberry Pi 5 clusters. One computer in one cell; slide a second on and it holds.
 - [fafoaas](https://github.com/copyleftdev/fafoaas) [TypeScript]: FAFO as a Service — an event-driven homage to FOAAS and a working masterclass in spec-first engineering: AsyncAPI 3 + MCP, polyglot codegen, derived contract tests, a generated conformant server, 98/98 mutation score. Consequences: eventual.
 
 ## Provenance
 
-Generated 2026-12-29 06:27 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2026-12-31 06:28 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.

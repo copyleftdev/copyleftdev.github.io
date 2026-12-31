@@ -341,6 +341,20 @@
     },
     {
       "@type": "SoftwareSourceCode",
+      "name": "albumin",
+      "codeRepository": "https://github.com/copyleftdev/albumin",
+      "description": "A thin package registry for the Blood language that lives in a GitHub repository",
+      "programmingLanguage": "JavaScript"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "albumin-hello",
+      "codeRepository": "https://github.com/copyleftdev/albumin-hello",
+      "description": "Test package for the Albumin registry",
+      "programmingLanguage": ""
+    },
+    {
+      "@type": "SoftwareSourceCode",
       "name": "alhazen-spec",
       "codeRepository": "https://github.com/copyleftdev/alhazen-spec",
       "description": "ALHAZEN is a quality engineering specification for tracing test evidence, replaying failures and checking whether a passing result still applies to the build you\u2019re about to ship.",
@@ -387,6 +401,20 @@
       "codeRepository": "https://github.com/copyleftdev/bitspark",
       "description": "Experimental bounded Rust market-data ingestion, exact candles, recovery, and REST/WebSocket snapshots",
       "programmingLanguage": "Rust"
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "blood-a2a",
+      "codeRepository": "https://github.com/copyleftdev/blood-a2a",
+      "description": "The Agent2Agent (A2A) protocol 1.0 for Blood. No I/O, no permissions.",
+      "programmingLanguage": ""
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "name": "blood-a2a-http",
+      "codeRepository": "https://github.com/copyleftdev/blood-a2a-http",
+      "description": "Run and call Agent2Agent (A2A) agents over HTTP, in Blood.",
+      "programmingLanguage": "Python"
     },
     {
       "@type": "SoftwareSourceCode",
@@ -450,34 +478,6 @@
       "codeRepository": "https://github.com/copyleftdev/claude-rust-todo-tutorial",
       "description": "Production-grade Claude Code artifacts (hooks, agents, commands, gates, sweeps, drifts) wrapped around an axum + sqlx + sqlite todo API. Tutorial.",
       "programmingLanguage": "Shell"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "coelacanth",
-      "codeRepository": "https://github.com/copyleftdev/coelacanth",
-      "description": "AI-first Unix primitives, clean-room reimplemented in Zig under one self-describing, machine-checkable contract",
-      "programmingLanguage": "Zig"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "copyleftdev",
-      "codeRepository": "https://github.com/copyleftdev/copyleftdev",
-      "description": "Systems-level software engineer building security tools, developer infrastructure, and AI-native systems in Rust, Go, and Zig. 560+ open source repositories.",
-      "programmingLanguage": "Python"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "cowiki-rs",
-      "codeRepository": "https://github.com/copyleftdev/cowiki-rs",
-      "description": "Formally verified spreading activation primitives for the Co-Wiki architecture (Shomo, 2026). 7 Rust crates, 113 tests, 0 unsafe.",
-      "programmingLanguage": "Rust"
-    },
-    {
-      "@type": "SoftwareSourceCode",
-      "name": "dado",
-      "codeRepository": "https://github.com/copyleftdev/dado",
-      "description": "Open-hardware modular enclosure for Raspberry Pi 5 clusters. One computer in one cell; slide a second on and it holds.",
-      "programmingLanguage": "Python"
     }
   ]
 }
@@ -537,8 +537,8 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     <ul class="meta">
       <li>Oahu, Hawaii, United States</li>
       <li>On GitHub since 2008</li>
-      <li>169 original public repositories</li>
-      <li>250 followers</li>
+      <li>173 original public repositories</li>
+      <li>249 followers</li>
       <li><a href="mailto:don@codetestcode.io">don@codetestcode.io</a></li>
     </ul>
   </header>
@@ -556,7 +556,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
   <h2>Public work</h2>
   <p class="blurb">Generated from the GitHub API on every run, so this list cannot outlive the repositories it describes. Forks are excluded. Machine-readable: <a href="https://copyleftdev.github.io/repos.json">repos.json</a>, <a href="https://copyleftdev.github.io/llms.txt">llms.txt</a>.</p>
   <section id="security">
-    <h3>Security &amp; detection <span class="count">37</span></h3>
+    <h3>Security &amp; detection <span class="count">38</span></h3>
     <p class="blurb">Beacon detection, anomaly detection, scanners, fuzzers, supply-chain and network forensics.</p>
     <ul class="repos">
       <li>
@@ -588,6 +588,11 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <a href="https://github.com/copyleftdev/mini-shai-hulud-dragnet"><code>mini-shai-hulud-dragnet</code></a>
         <span class="lang">Shell</span><span class="stars" title="stars">★ 1</span>
         <p>Forensic dataset + live dashboard for the 2026-04-29 &#x27;A Mini Shai-Hulud has Appeared&#x27; npm supply-chain worm by TeamPCP. 1,117 dropbox repos, 22 compromised accounts, 47 IOCs across 14 kinds. Trojaned: @cap-js, mbt, @bitwarden/cli. C2 attribution to AS209101 IP Vendetta Inc. JSONL data · kinetic dashboard · CC-BY-4.0.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/albumin"><code>albumin</code></a>
+        <span class="lang">JavaScript</span>
+        <p>A thin package registry for the Blood language that lives in a GitHub repository</p>
       </li>
       <li>
         <a href="https://github.com/copyleftdev/bifrost-editorial"><code>bifrost-editorial</code></a>
@@ -1033,7 +1038,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     </ul>
   </section>
   <section id="ai">
-    <h3>AI &amp; agent infrastructure <span class="count">35</span></h3>
+    <h3>AI &amp; agent infrastructure <span class="count">37</span></h3>
     <p class="blurb">Protocols, servers, and exact instruments for multi-agent systems — built so an agent gets facts instead of guesses.</p>
     <ul class="repos">
       <li>
@@ -1110,6 +1115,16 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <a href="https://github.com/copyleftdev/allman"><code>allman</code></a>
         <span class="lang">Rust</span>
         <p>High-performance MCP agent mail server — lock-free message routing, NRT search, Git audit trail. Built in Rust.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/blood-a2a"><code>blood-a2a</code></a>
+        
+        <p>The Agent2Agent (A2A) protocol 1.0 for Blood. No I/O, no permissions.</p>
+      </li>
+      <li>
+        <a href="https://github.com/copyleftdev/blood-a2a-http"><code>blood-a2a-http</code></a>
+        <span class="lang">Python</span>
+        <p>Run and call Agent2Agent (A2A) agents over HTTP, in Blood.</p>
       </li>
       <li>
         <a href="https://github.com/copyleftdev/blow-its-mind"><code>blow-its-mind</code></a>
@@ -1400,7 +1415,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
     </ul>
   </section>
   <section id="absurd">
-    <h3>Education &amp; the absurd <span class="count">5</span></h3>
+    <h3>Education &amp; the absurd <span class="count">6</span></h3>
     <p class="blurb">Teaching material, and things built entirely too seriously on purpose.</p>
     <ul class="repos">
       <li>
@@ -1419,6 +1434,11 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
         <p>Mathematically serious Rust crate for a deeply unserious Silicon Valley tip-to-tip efficiency empire.</p>
       </li>
       <li>
+        <a href="https://github.com/copyleftdev/albumin-hello"><code>albumin-hello</code></a>
+        
+        <p>Test package for the Albumin registry</p>
+      </li>
+      <li>
         <a href="https://github.com/copyleftdev/dado"><code>dado</code></a>
         <span class="lang">Python</span>
         <p>Open-hardware modular enclosure for Raspberry Pi 5 clusters. One computer in one cell; slide a second on and it holds.</p>
@@ -1433,14 +1453,14 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
 
   <h2>Recently pushed</h2>
   <ul class="plain">
-      <li><a href="https://github.com/copyleftdev/veil-sdk"><code>veil-sdk</code></a> <time datetime="2026-12-30T06:21:11Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-12-30T06:16:42Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-12-30T05:08:48Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/vajra"><code>vajra</code></a> <time datetime="2026-12-30T04:23:54Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-12-30T04:23:48Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/emberfield-studio"><code>emberfield-studio</code></a> <time datetime="2026-12-30T02:30:06Z">2026-12-30</time></li>
-      <li><a href="https://github.com/copyleftdev/market-data-rangefinder"><code>market-data-rangefinder</code></a> <time datetime="2026-12-29T13:22:36Z">2026-12-29</time></li>
-      <li><a href="https://github.com/copyleftdev/kilo-data"><code>kilo-data</code></a> <time datetime="2026-12-29T05:46:18Z">2026-12-29</time></li>
+      <li><a href="https://github.com/copyleftdev/leet-index"><code>leet-index</code></a> <time datetime="2026-12-31T06:17:07Z">2026-12-31</time></li>
+      <li><a href="https://github.com/copyleftdev/vulngraph-data"><code>vulngraph-data</code></a> <time datetime="2026-12-31T05:10:07Z">2026-12-31</time></li>
+      <li><a href="https://github.com/copyleftdev/copyleftdev"><code>copyleftdev</code></a> <time datetime="2026-12-31T04:23:51Z">2026-12-31</time></li>
+      <li><a href="https://github.com/copyleftdev/emberfield-studio"><code>emberfield-studio</code></a> <time datetime="2026-12-30T23:51:07Z">2026-12-30</time></li>
+      <li><a href="https://github.com/copyleftdev/albumin"><code>albumin</code></a> <time datetime="2026-12-30T22:48:59Z">2026-12-30</time></li>
+      <li><a href="https://github.com/copyleftdev/blood-a2a-http"><code>blood-a2a-http</code></a> <time datetime="2026-12-30T22:40:52Z">2026-12-30</time></li>
+      <li><a href="https://github.com/copyleftdev/blood-a2a"><code>blood-a2a</code></a> <time datetime="2026-12-30T22:39:13Z">2026-12-30</time></li>
+      <li><a href="https://github.com/copyleftdev/hoa-rs"><code>hoa-rs</code></a> <time datetime="2026-12-30T21:01:18Z">2026-12-30</time></li>
   </ul>
 
   <h2>Elsewhere</h2>
@@ -1455,7 +1475,7 @@ footer { margin-top: 4rem; padding-top: 1.5rem; border-top: 1px solid var(--rule
   </ul>
 
   <footer>
-    <p>Last generated 2026-12-30 06:27 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
+    <p>Last generated 2026-12-31 06:28 UTC. Source: <a href="https://github.com/copyleftdev/copyleftdev.github.io">copyleftdev/copyleftdev.github.io</a>.</p>
     <p>This page is self-published and describes its author. Every claim about a repository links to that repository; treat the rest as self-description.</p>
   </footer>
 </main>
