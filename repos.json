@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-31 06:28 UTC",
+  "generated": "2027-01-01 06:28 UTC",
   "person": {
     "name": "Don Johnson",
     "handle": "copyleftdev",
@@ -14,7 +14,7 @@
       "https://tokentip.to/@copyleftdev"
     ]
   },
-  "count": 173,
+  "count": 174,
   "repositories": [
     {
       "name": "emv-3ds",
@@ -720,7 +720,7 @@
       "stars": 1,
       "archived": false,
       "created": "2023-06-01T23:04:59Z",
-      "pushed": "2026-12-31T06:17:07Z",
+      "pushed": "2027-01-01T06:17:04Z",
       "category": "devtools"
     },
     {
@@ -1137,6 +1137,18 @@
       "category": "security"
     },
     {
+      "name": "bitcoin-twice",
+      "url": "https://github.com/copyleftdev/bitcoin-twice",
+      "description": "One approval, two Bitcoin buys. An interactive TLA+ and Python lab on timeouts, order IDs, partial fills and retries.",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "archived": false,
+      "created": "2026-12-31T06:44:49Z",
+      "pushed": "2026-12-31T06:49:17Z",
+      "category": "absurd"
+    },
+    {
       "name": "bitf",
       "url": "https://github.com/copyleftdev/bitf",
       "description": "Live crypto market observatory with a fluid correlation network, streaming telemetry, and historical replay.",
@@ -1435,7 +1447,7 @@
       "stars": 0,
       "archived": false,
       "created": "2024-05-13T06:04:11Z",
-      "pushed": "2026-12-31T04:23:51Z",
+      "pushed": "2027-01-01T04:23:36Z",
       "category": "ai"
     },
     {
@@ -1607,7 +1619,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-12-23T13:27:38Z",
-      "pushed": "2026-12-30T23:51:07Z",
+      "pushed": "2026-12-31T11:24:32Z",
       "category": "security"
     },
     {
@@ -2358,7 +2370,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-13T05:37:04Z",
-      "pushed": "2026-12-29T05:46:18Z",
+      "pushed": "2027-01-01T05:42:13Z",
       "category": "security"
     },
     {
@@ -2490,7 +2502,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-11-29T07:17:23Z",
-      "pushed": "2026-12-30T13:22:54Z",
+      "pushed": "2026-12-31T13:23:15Z",
       "category": "systems"
     },
     {
@@ -3470,7 +3482,7 @@
       "stars": 0,
       "archived": false,
       "created": "2026-07-21T06:21:44Z",
-      "pushed": "2026-12-31T05:10:07Z",
+      "pushed": "2027-01-01T05:03:58Z",
       "category": "security"
     },
     {
