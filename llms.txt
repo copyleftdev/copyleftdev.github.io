@@ -9,7 +9,7 @@
 - Location: Oahu, Hawaii, United States
 - Email: don@codetestcode.io
 - Active on GitHub since: 2008-05-28
-- Original public repositories: 174
+- Original public repositories: 175
 - Followers: 249
 
 Disambiguation: Don Johnson is a systems software engineer in Oahu, Hawaii, who publishes open source as copyleftdev and is reachable at codetestcode.io. He is not the American actor of the same name.
@@ -48,6 +48,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [bifrost-editorial](https://github.com/copyleftdev/bifrost-editorial) [Python]: 
 - [bitf](https://github.com/copyleftdev/bitf) [TypeScript]: Live crypto market observatory with a fluid correlation network, streaming telemetry, and historical replay.
 - [bruno](https://github.com/copyleftdev/bruno) [Rust]: Zero-trust proxy network — nodes prove hardware identity via TPM 2.0 remote attestation before receiving ephemeral mTLS certificates. Written in Rust.
+- [centrifuge](https://github.com/copyleftdev/centrifuge) [Python]: Separates network packets into their layers, for Blood. No permissions, no copies, no allocation.
 - [claude-rust-todo-tutorial](https://github.com/copyleftdev/claude-rust-todo-tutorial) [Shell]: Production-grade Claude Code artifacts (hooks, agents, commands, gates, sweeps, drifts) wrapped around an axum + sqlx + sqlite todo API. Tutorial.
 - [darkstar](https://github.com/copyleftdev/darkstar) [Zig]: Backend-less internet health and flux monitoring tool (Zig)
 - [dev-to-comment-hustle](https://github.com/copyleftdev/dev-to-comment-hustle) [Shell]: Evidence file: a DEV comment-spam campaign traced to a legitimate SaaS affiliate link. Not malware — the economics are the vulnerability. 15 raw captures, 6 diagrams, reproduce script.
@@ -88,6 +89,7 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [hook-bin](https://github.com/copyleftdev/hook-bin) [Rust]: Single-binary webhook inbox — capture, inspect, and debug HTTP webhooks with zero dependencies. Embedded SQLite, live dashboard, cross-platform. Just scp and run.
 - [jevlin](https://github.com/copyleftdev/jevlin) [Zig]: Zig SDK for TypeSafe AI's Jev decision API. Typed classification, scoring and yes/no probabilities with bounded buffers, retries and deadlines.
 - [leet-index](https://github.com/copyleftdev/leet-index) [JavaScript]: Activity-aware rankings for US-based GitHub developers, with transparent scoring and exportable public data.
+- [sigma-mono](https://github.com/copyleftdev/sigma-mono) [Python]: A monospaced coding font with a verifiable signature in its curves. Ten styles, 25 programming ligatures, and an interactive glyph studio.
 - [whatthediff](https://github.com/copyleftdev/whatthediff) [Zig]: What actually matters across N files: consensus, drift, outliers and variant families — for configs, JSON, YAML, XML, PDF, even executables (SSDeep-class fuzzy analysis). Deterministic, evidence-backed, zero-dependency Zig.
 - [alhazen-spec](https://github.com/copyleftdev/alhazen-spec) [TLA]: ALHAZEN is a quality engineering specification for tracing test evidence, replaying failures and checking whether a passing result still applies to the build you’re about to ship.
 - [art-of-context-and-intent](https://github.com/copyleftdev/art-of-context-and-intent) [HTML]: Why prompts are just the surface. Depth comes from the system you build. — Don Johnson
@@ -125,7 +127,6 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 - [r30rg](https://github.com/copyleftdev/r30rg) [Rust]: Chaos & adversarial testing framework for Arbitrum rollup stacks — deterministic simulation + live Docker fault injection. Same seed = same chaos = reproducible bugs.
 - [ringwright](https://github.com/copyleftdev/ringwright) [Rust]: Build editable 3D parts with code and AI tools. Preview changes, check dimensions, and export CAD models you can keep working on.
 - [shard-router](https://github.com/copyleftdev/shard-router) [Makefile]: Deterministic-first shard router for the Kalshi exchange: verified shard resolution, exact integer fee schedules, async-safe prefunding, ledger reconciliation, VOPR-style DST. Rust, TigerStyle.
-- [sigma-mono](https://github.com/copyleftdev/sigma-mono) [Python]: A monospaced coding font with a verifiable signature in its curves. Ten styles, 25 programming ligatures, and an interactive glyph studio.
 - [simulated-annealing-article](https://github.com/copyleftdev/simulated-annealing-article) [Rust]: Stop Guessing: simulated annealing article with a reproducible Rust experiment, equal-budget baselines, raw results, and independent verification.
 - [superforecasting-skills-pack](https://github.com/copyleftdev/superforecasting-skills-pack) [Python]: Thirteen research-attributed forecasting skills for Claude — Brier scoring, calibration decomposition, logit pooling, Bayesian updating, reference classes, conditional trees. Every technique names its research and states its limits.
 - [tapehound](https://github.com/copyleftdev/tapehound) [Rust]: High-performance Kalshi venue scanner: liquid markets, whale fills, live SSE stream. Rust, SIMD hot path, TigerStyle discipline.
@@ -227,4 +228,4 @@ Design principle: If it can't be deployed with scp and run without a runtime, it
 
 ## Provenance
 
-Generated 2027-01-01 06:28 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
+Generated 2027-01-02 06:25 UTC from the GitHub REST API by https://github.com/copyleftdev/copyleftdev.github.io. Repositories absent from this file are not public; third-party indexes listing other repositories under this account are stale. This document is self-published and describes its author.
